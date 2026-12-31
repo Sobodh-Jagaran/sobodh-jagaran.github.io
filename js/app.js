@@ -9,11 +9,13 @@ import {
 import { renderLanding } from './views/landing.js';
 import { renderServices } from './views/services.js';
 import { renderAbout } from './views/about.js';
+import { renderWork } from './views/work.js';
 
 const publicViews = {
   landing: renderLanding,
   services: renderServices,
   about: renderAbout,
+  work: renderWork,
 };
 
 let renderSequence = 0;

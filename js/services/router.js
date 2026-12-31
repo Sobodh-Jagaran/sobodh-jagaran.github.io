@@ -21,6 +21,10 @@ export const ROUTE_META = {
     path: '/services',
     title: site.pages.services.title,
   },
+  work: {
+    path: '/work',
+    title: site.pages.work.title,
+  },
   about: {
     path: '/about',
     title: site.pages.about.title,
@@ -54,6 +58,7 @@ export const getRoute = () => {
 
   if (path === '/services') return 'services';
   if (path === '/about') return 'about';
+  if (path === '/work') return 'work';
   return 'landing';
 };
 

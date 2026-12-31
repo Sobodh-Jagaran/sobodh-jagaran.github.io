@@ -20,7 +20,7 @@ const ROOT = resolve(fileURLToPath(new URL('.', import.meta.url)));
  */
 const BASE = '/';
 
-const PUBLIC_ROUTES = new Set(['/', '/services', '/about']);
+const PUBLIC_ROUTES = new Set(['/', '/services', '/work', '/about']);
 
 /** Keep the generated marker next to the doctype, never before it. */
 const withGeneratedBanner = (html) =>

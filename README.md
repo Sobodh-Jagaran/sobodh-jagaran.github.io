@@ -154,7 +154,7 @@ GitHub Pages serves the repo root on `main`. This is a **user site**, so the bas
 npm run build     # Vite -> dist/
 npm run check     # price drift guard
 npm run publish   # dist/ -> root index.html, 404.html, assets/build/
- git add index.html services.html about.html 404.html assets/build content html js css scripts package.json README.md
+ git add index.html services.html work.html about.html 404.html assets/build content html js css scripts package.json README.md
 git commit -m "Build clean-URL SPA"
 git push
 ```

@@ -1,0 +1,82 @@
+{
+  "kicker": "Work",
+  "title": "Concept demos",
+  "intro": "Five small examples of what I can build. Try them. They use made-up data and nothing is saved.",
+  "badge": "Concept demo · sample data",
+  "demos": [
+    {
+      "id": "booking",
+      "title": "Booking system",
+      "text": "Customers pick a time themselves, so you stop taking bookings by phone.",
+      "cta": "I need bookings",
+      "message": "Hi Sobodh, I tried your booking demo. I need something like it for: "
+    },
+    {
+      "id": "dashboard",
+      "title": "Sales dashboard",
+      "text": "See what sold, month by month, without digging through spreadsheets.",
+      "cta": "I need reports",
+      "message": "Hi Sobodh, I tried your sales dashboard demo. I need reports for: "
+    },
+    {
+      "id": "invoice",
+      "title": "Invoice automation",
+      "text": "A list of orders becomes an invoice in one click, with the sums done for you.",
+      "cta": "Automate my paperwork",
+      "message": "Hi Sobodh, I tried your invoice demo. I want to automate: "
+    },
+    {
+      "id": "stock",
+      "title": "Stock tracker",
+      "text": "Know what is on the shelf and get warned before you run out.",
+      "cta": "I need stock tracking",
+      "message": "Hi Sobodh, I tried your stock demo. I need to track: "
+    },
+    {
+      "id": "quote",
+      "title": "Quote calculator",
+      "text": "Visitors get a price estimate on your site before they call. This one is for a painting business.",
+      "cta": "I need a calculator",
+      "message": "Hi Sobodh, I tried your quote calculator demo. I need one for: "
+    }
+  ],
+  "booking": {
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    "times": ["09:00", "10:00", "11:00", "14:00", "15:00", "16:00"],
+    "taken": ["Mon 09:00", "Mon 14:00", "Tue 11:00", "Wed 09:00", "Wed 10:00", "Thu 15:00", "Fri 16:00"]
+  },
+  "sales": {
+    "products": ["Coffee", "Muffins", "Sandwiches", "Juice"],
+    "months": [
+      { "name": "Jan", "units": [620, 210, 180, 150] },
+      { "name": "Feb", "units": [580, 260, 200, 140] },
+      { "name": "Mar", "units": [710, 240, 260, 120] },
+      { "name": "Apr", "units": [760, 300, 230, 90] }
+    ],
+    "prices": [28, 22, 55, 20]
+  },
+  "invoice": {
+    "customer": "Sample Customer",
+    "vat": 15,
+    "orders": [
+      { "item": "Printed flyers", "qty": 500, "price": 1.2 },
+      { "item": "Pull-up banner", "qty": 2, "price": 650 },
+      { "item": "Business cards (box)", "qty": 4, "price": 180 }
+    ]
+  },
+  "stock": {
+    "low": 5,
+    "restock": 10,
+    "items": [
+      { "name": "Printer paper", "qty": 14 },
+      { "name": "Black toner", "qty": 6 },
+      { "name": "Packing boxes", "qty": 3 }
+    ]
+  },
+  "quote": {
+    "perSquareMetre": 45,
+    "extraCoat": 18,
+    "ceiling": 900,
+    "callOut": 350
+  }
+}
