@@ -48,7 +48,7 @@ const skillsBlock = () =>
   el('div', { class: 'about-block about-caps' }, [
     el('h2', {}, resume.capabilities.title),
     el('div', { class: 'about-cards' }, resume.capabilities.items.map((item) =>
-      el('div', { class: `about-card cap-${item.color}` }, [
+      el('div', { class: 'about-card' }, [
         icon(item.icon),
         el('h3', {}, item.title),
         el('div', {}, item.skills.map((skill) =>

@@ -64,26 +64,11 @@ header{
 .btn-block{width:100%}
 
 /* ---- Hero ------------------------------------------------------------- */
-.hero{position:relative;padding:64px 0 56px;overflow:hidden}
-.hero::before{
-  content:"";position:absolute;inset:-30% 40% 40% -30%;
-  background:radial-gradient(circle,rgba(59,130,246,.18),transparent 62%);
-  pointer-events:none;
-}
-.hero-inner{position:relative;max-width:780px}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--blue-light);border:1px solid var(--line-strong);
-  background:rgba(59,130,246,.08);padding:6px 12px;border-radius:var(--radius);margin-bottom:22px;
-}
-.eyebrow .dot{width:6px;height:6px;border-radius:var(--radius);background:var(--green);box-shadow:0 0 8px var(--green)}
+
 h1,h2,h3{color:#fff}
 h1{font-size:clamp(2rem,6.2vw,3.4rem);line-height:1.08;font-weight:800;letter-spacing:-.02em}
 h1 .accent{color:var(--blue-light);text-shadow:0 0 26px rgba(96,165,250,.4)}
-.lede{margin-top:20px;font-size:clamp(1rem,2.4vw,1.14rem);color:var(--muted);max-width:62ch}
-.lede strong{color:var(--text);font-weight:600}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
 .trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;padding-top:24px;border-top:1px solid var(--line);font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .trust span{display:flex;align-items:center;gap:7px}
 .trust svg{width:14px;height:14px;color:var(--green);flex:none}
@@ -139,24 +124,6 @@ h2{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15;font-weight:800;letter-sp
 .step h3{font-size:1rem;margin-bottom:6px}
 .step p{font-size:.88rem;color:var(--muted)}
 
-/* ---- Why me ----------------------------------------------------------- */
-.why{display:grid;gap:14px;grid-template-columns:1fr}
-@media(min-width:640px){.why{grid-template-columns:repeat(2,1fr)}}
-.why-item{display:flex;gap:13px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
-.why i{width:20px;height:20px;color:var(--blue-light);flex:none;margin-top:2px}
-.why-item svg{width:20px;height:20px;color:var(--blue-light);flex:none;margin-top:2px}
-.why-item h3{font-size:.94rem;margin-bottom:3px}
-.why-item p{font-size:.84rem;color:var(--muted)}
-
-/* ---- Credentials strip ------------------------------------------------ */
-.creds{
-  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;
-  margin-top:22px;padding:20px 24px;border-radius:var(--radius);
-  background:rgba(59,130,246,.07);border:1px solid var(--line);
-}
-.creds p{font-size:.86rem;color:var(--muted);max-width:56ch}
-.creds p strong{color:var(--text)}
-
 /* ---- FAQ -------------------------------------------------------------- */
 .faq{display:grid;gap:10px}
 details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:0 20px}
@@ -178,7 +145,6 @@ details p{padding-bottom:18px;font-size:.88rem;color:var(--muted)}
 .contact-card h2{max-width:24ch;margin-inline:auto}
 .contact-card p{margin-top:14px;color:var(--muted);max-width:52ch;margin-inline:auto}
 .contact-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
-.contact-meta{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;margin-top:26px;font-size:.82rem;color:var(--muted)}
 
 /* ---- Footer ----------------------------------------------------------- */
 footer{border-top:1px solid var(--line);padding:30px 0;font-size:.78rem;color:#6b7280;text-align:center}
@@ -196,16 +162,10 @@ footer a{color:var(--muted)}
 .hidden{display:none !important}
 
 /* ---- About/CV view ---------------------------------------------------- */
-.about-sub{color:var(--blue-light);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem;margin-top:12px}
-.about-slogan{color:var(--muted);margin-top:18px;font-size:1.05rem}
-.about-grid{display:grid;gap:16px;grid-template-columns:1fr}
-@media(min-width:900px){.about-grid{grid-template-columns:2fr 1fr}}
+
 .about-lead{font-size:.95rem;color:var(--muted);margin-bottom:14px}
 .about-lead strong{color:var(--text)}
-.about-panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:16px}
-.about-panel h2{font-size:1.3rem;margin-bottom:12px}
-.about-panel h3{font-size:1rem;margin-bottom:4px}
-.about-panel p{font-size:.9rem;color:var(--muted)}
+
 .about-list{display:grid;gap:10px;margin-top:14px}
 .about-list li{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;color:var(--muted)}
 .about-list svg{width:15px;height:15px;color:var(--green);flex:none;margin-top:4px}
@@ -219,11 +179,7 @@ footer a{color:var(--muted)}
   border:1px solid #6b7280;border-radius:var(--radius);padding:.25rem .75rem;
   font-size:.82rem;font-weight:500;margin-right:.5rem;margin-bottom:.5rem;
 }
-.about-job{padding:18px 0;border-bottom:1px solid var(--line)}
-.about-job:last-child{border-bottom:0}
-.about-job .role{color:var(--blue-light);font-weight:600;font-size:.9rem}
-.about-job ul{margin-top:10px;display:grid;gap:7px}
-.about-job li{font-size:.9rem;color:var(--muted)}
+
 .markdown-strong{color:var(--text);font-weight:700}
 .loading-view{padding:80px 20px;text-align:center;color:var(--muted)}
 .spinner{
@@ -288,8 +244,7 @@ footer a{color:var(--muted)}
 body:has(.profile) .brand{display:none}
 }
 body:has(.profile) .brand{visibility:hidden}
-.about-grid>*{min-width:0}
-.about-grid .skill-chip{white-space:normal}
+
 @media(prefers-reduced-motion:no-preference){
 .profile-inner>*,.ability{animation:rise .5s ease backwards}
 .ability{transition:transform .2s ease,box-shadow .2s ease}
@@ -330,12 +285,9 @@ body:has(.profile) .brand{visibility:hidden}
 .about-card .skill-chip{white-space:normal}
 .about-note{text-align:center;font-size:.85rem;color:var(--muted);margin-bottom:12px}
 .about-card .about-note{text-align:left;margin:0}
-.about-job{margin-bottom:12px;border-bottom:0}
-.about-job:last-child{margin-bottom:0}
-.about-job-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
-.about-job .about-list{margin-top:8px}
+
 .skill-chip,.date-chip{border-radius:var(--radius)}
-.about-job{margin-bottom:12px}
+
 @media(min-width:900px){.about-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .about-caps .about-cards{grid-template-columns:minmax(0,1fr);gap:8px}
 .about-caps .about-card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;align-items:center;padding:14px 18px}

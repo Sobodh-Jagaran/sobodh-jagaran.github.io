@@ -77,7 +77,6 @@ Adding or removing an offer needs no code change: edit the array. `js/views/serv
 │   └── resume.json         <-- CV data used by /about
 ├── html/
 │   ├── shell.html          <-- SOURCE shell: header, footer, #view, build tokens.
-│   └── page.html           <-- static fallback template used by build:static.
 ├── js/views/               <-- route renderers
 │   ├── landing.js
 │   ├── services.js
@@ -91,7 +90,6 @@ Adding or removing an offer needs no code change: edit the array. `js/views/serv
 │   └── utils/dom.js
 ├── css/tailwind.css        <-- compiled Tailwind + brand/component CSS
 ├── scripts/
-│   ├── build.mjs           <-- static fallback renderer
 │   ├── check-prices.mjs    <-- price drift guard
 │   └── publish.mjs         <-- copies dist/ shell + assets to repo root
 ├── vite.config.js
@@ -174,7 +172,6 @@ npm run publish
 npm run preview
 ```
 
-`npm run build:static` still renders the old single-file landing page from `html/page.html`. It writes root `index.html`, so after testing that fallback **always rerun `npm run build && npm run publish`** or the root will keep serving the static page instead of the SPA.
 
 
 ---
