@@ -10,7 +10,7 @@ export const emailLink = (site) =>
 
 export const sectionHead = (kicker, title, text, heading = 'h2') =>
   el('div', { class: 'section-head' }, [
-    el('div', { class: 'kicker' }, kicker),
+    kicker ? el('div', { class: 'kicker' }, kicker) : null,
     el(heading, {}, title),
     text ? el('p', {}, text) : null,
   ]);

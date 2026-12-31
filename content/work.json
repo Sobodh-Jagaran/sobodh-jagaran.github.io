@@ -1,51 +1,84 @@
 {
-  "kicker": "Work",
   "title": "Concept demos",
-  "intro": "Five small examples of what I can build. Try them. They use made-up data and nothing is saved.",
+  "intro": "Try them with made-up data.",
+  "gainsTitle": "What you get",
+  "decisionsTitle": "Output → decision",
   "badge": "Concept demo · sample data",
   "demos": [
     {
       "id": "booking",
+      "tab": "Booking",
+      "icon": "calendar-check",
       "title": "Booking system",
-      "text": "Customers pick a time themselves, so you stop taking bookings by phone.",
+      "text": "Helps you decide when to add hours and when to run a special, because you can see which days fill up and which stay empty.",
+      "gains": ["Fewer phone calls and messages to manage", "No double bookings", "Customers can book after hours"],
       "cta": "I need bookings",
       "message": "Hi Sobodh, I tried your booking demo. I need something like it for: "
     },
     {
       "id": "dashboard",
+      "tab": "Sales",
+      "icon": "bar-chart-3",
       "title": "Sales dashboard",
-      "text": "See what sold, month by month, without digging through spreadsheets.",
+      "text": "Helps you decide what to make more of and what to drop, without digging through spreadsheets.",
+      "gains": ["Less money tied up in slow sellers", "Your best sellers stay in stock", "Answers in seconds, not an evening of sums"],
       "cta": "I need reports",
       "message": "Hi Sobodh, I tried your sales dashboard demo. I need reports for: "
     },
     {
       "id": "invoice",
+      "tab": "Invoice",
+      "icon": "file-text",
       "title": "Invoice automation",
-      "text": "A list of orders becomes an invoice in one click, with the sums done for you.",
+      "text": "Helps you decide whether to ask for a deposit, with the full total ready in one click.",
+      "gains": ["Less time on paperwork", "No adding-up mistakes", "You get paid sooner by billing the same day"],
       "cta": "Automate my paperwork",
       "message": "Hi Sobodh, I tried your invoice demo. I want to automate: "
     },
     {
       "id": "stock",
+      "tab": "Stock",
+      "icon": "package",
       "title": "Stock tracker",
-      "text": "Know what is on the shelf and get warned before you run out.",
+      "text": "Helps you decide what to order and when, before you run out or tie up cash in extra stock.",
+      "gains": ["Fewer lost sales from empty shelves", "Less cash sitting in extra stock", "No more counting by memory"],
       "cta": "I need stock tracking",
       "message": "Hi Sobodh, I tried your stock demo. I need to track: "
     },
     {
       "id": "quote",
+      "tab": "Quote",
+      "icon": "calculator",
       "title": "Quote calculator",
-      "text": "Visitors get a price estimate on your site before they call. This one is for a painting business.",
+      "text": "Helps your customer decide to go ahead before calling, so you spend time on serious enquiries. This one is for a painting business.",
+      "gains": ["Fewer quotes for people who were never going to buy", "Customers get a figure at any hour", "Every price worked out the same way"],
       "cta": "I need a calculator",
       "message": "Hi Sobodh, I tried your quote calculator demo. I need one for: "
     }
   ],
   "booking": {
-    "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
     "times": ["09:00", "10:00", "11:00", "14:00", "15:00", "16:00"],
-    "taken": ["Mon 09:00", "Mon 14:00", "Tue 11:00", "Wed 09:00", "Wed 10:00", "Thu 15:00", "Fri 16:00"]
+    "span": 5,
+    "calendar": [
+      { "day": "Mon", "date": 21, "taken": ["09:00", "10:00", "11:00", "14:00", "15:00"] },
+      { "day": "Tue", "date": 22, "taken": ["09:00", "10:00", "14:00", "15:00"] },
+      { "day": "Wed", "date": 23, "taken": ["09:00", "10:00", "11:00", "15:00", "16:00"] },
+      { "day": "Thu", "date": 24, "taken": ["10:00", "11:00", "14:00", "15:00"] },
+      { "day": "Fri", "date": 25, "taken": ["09:00", "10:00", "11:00", "14:00", "15:00", "16:00"] },
+      { "day": "Mon", "date": 28, "taken": ["09:00", "14:00"] },
+      { "day": "Tue", "date": 29, "taken": [] },
+      { "day": "Wed", "date": 30, "taken": ["09:00", "10:00"] },
+      { "day": "Thu", "date": 31, "taken": ["15:00"] },
+      { "day": "Fri", "date": 1, "taken": ["09:00", "10:00", "11:00", "14:00", "16:00"] },
+      { "day": "Mon", "date": 4, "taken": ["10:00"] },
+      { "day": "Tue", "date": 5, "taken": [] },
+      { "day": "Wed", "date": 6, "taken": ["14:00"] },
+      { "day": "Thu", "date": 7, "taken": ["09:00", "15:00"] },
+      { "day": "Fri", "date": 8, "taken": ["10:00", "11:00", "16:00"] }
+    ]
   },
   "sales": {
+    "monthNames": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"],
     "products": ["Coffee", "Muffins", "Sandwiches", "Juice"],
     "months": [
       { "name": "Jan", "units": [620, 210, 180, 150] },
@@ -58,6 +91,14 @@
   "invoice": {
     "customer": "Sample Customer",
     "vat": 15,
+    "deposit": { "over": 1000, "percent": 50 },
+    "catalogue": [
+      { "item": "Printed flyers", "qty": 500, "price": 1.2 },
+      { "item": "Pull-up banner", "qty": 1, "price": 650 },
+      { "item": "Business cards (box)", "qty": 2, "price": 180 },
+      { "item": "Logo design", "qty": 1, "price": 900 },
+      { "item": "Vinyl stickers", "qty": 100, "price": 3.5 }
+    ],
     "orders": [
       { "item": "Printed flyers", "qty": 500, "price": 1.2 },
       { "item": "Pull-up banner", "qty": 2, "price": 650 },
@@ -65,18 +106,25 @@
     ]
   },
   "stock": {
-    "low": 5,
-    "restock": 10,
+    "maxItems": 8,
     "items": [
-      { "name": "Printer paper", "qty": 14 },
-      { "name": "Black toner", "qty": 6 },
-      { "name": "Packing boxes", "qty": 3 }
+      { "name": "Printer paper", "qty": 14, "low": 5 },
+      { "name": "Black toner", "qty": 6, "low": 4 },
+      { "name": "Packing boxes", "qty": 3, "low": 10 }
     ]
   },
   "quote": {
     "perSquareMetre": 45,
     "extraCoat": 18,
     "ceiling": 900,
-    "callOut": 350
+    "callOut": 350,
+    "visitOver": 3000,
+    "depositPercent": 50,
+    "maxRooms": 6,
+    "rooms": [
+      { "name": "Lounge", "area": 40, "coats": 2, "ceiling": true },
+      { "name": "Bedroom", "area": 30, "coats": 1, "ceiling": false },
+      { "name": "Kitchen", "area": 22, "coats": 2, "ceiling": false }
+    ]
   }
 }
