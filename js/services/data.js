@@ -1,5 +1,5 @@
 import { initializeApp } from 'firebase/app';
-import { getAuth } from "firebase/auth";
+import { getAuth, sendPasswordResetEmail } from "firebase/auth";
 import { getDatabase, ref, get, set} from "firebase/database";
 
 const appId = "online-portfolio-cms";
@@ -17,8 +17,6 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getDatabase(app);
 ;
-const initialAuthToken = auth.currentUser ? auth.currentUser.za : null;
-
 export async function initializeFirebaseAndAuth() {
     return { auth, db };
 }
@@ -30,21 +28,46 @@ export async function saveResumeData(path, data) {
     await set(dataRef, data);
 }
 
+/**
+ * Firebase hangs rather than rejects when the Realtime Database is
+ * deactivated or unreachable. An unbounded `await` here means the JSON
+ * fallback below is never reached — the user sees a spinner forever.
+ * 4s is generous for a working connection and short enough to stay usable.
+ */
+const FIREBASE_TIMEOUT_MS = 4000;
+
+const withTimeout = (promise, label) =>
+    Promise.race([
+        promise,
+        new Promise((_, reject) =>
+            setTimeout(
+                () => reject(new Error(`${label} timed out after ${FIREBASE_TIMEOUT_MS}ms`)),
+                FIREBASE_TIMEOUT_MS
+            )
+        ),
+    ]);
+
 export async function loadResume() {
-    return await firebaseResumeData() || await jsonFileResumeData()
+    try {
+        const data = await firebaseResumeData();
+        if (data) return data;
+    } catch (err) {
+        console.warn('[data] Firebase resume unavailable, using local copy:', err.message);
+    }
+    return jsonFileResumeData();
 }
 
 async function firebaseResumeData() {
     const database = getDatabase()
     const resumeRef = ref(database, 'resume');
-    const snapshot = await get(resumeRef);
+    const snapshot = await withTimeout(get(resumeRef), 'resume read');
     const data = snapshot.val();
     return data;
 }
 
 async function jsonFileResumeData() {
-    const response = await fetch("./resume.json");
-    if (!response.ok) throw new Error(`Failed to load resume.json (${response.status})`);
+    const response = await fetch("/content/resume.json");
+    if (!response.ok) throw new Error(`Failed to load content/resume.json (${response.status})`);
     return response.json();
 }
 
@@ -53,7 +76,7 @@ export async function loadMediaAssets() {
     const mediaRef = ref(database, 'assets');
     const snapshot = await get(mediaRef);
     const data = snapshot.val();
-    return data;
+    return Array.isArray(data) ? data : [];
 }
 
 export async function saveMediaAssets(assets) {
@@ -62,20 +85,22 @@ export async function saveMediaAssets(assets) {
     await set(dataRef, assets);
 }
 
+const DEFAULT_CONFIG = {
+    siteTitle: 'Sobodh Jagaran | Full-Stack Developer & Systems Architect',
+    siteDescription: "Sobodh Jagaran: Don't Just Write Code. Architect Reliability. Polyglot Full-Stack Developer and Systems Architect with 10+ years of experience in Java, C#, Angular, and robust system automation.",
+    gaId: '',
+    maintenanceMode: false
+};
+
 export async function loadConfig() {
-    const database = getDatabase()
-    const configRef = ref(database, 'config');
-    const snapshot = await get(configRef);
-    let data = snapshot.exists() ? snapshot.val() :  null;
-    if (data === null) {
-        data =  {
-            siteTitle: 'Sobodh Jagaran | Full-Stack Developer & Systems Architect',
-            siteDescription: "Sobodh Jagaran: Don't Just Write Code. Architect Reliability. Polyglot Full-Stack Developer and Systems Architect with 10+ years of experience in Java, C#, Angular, and robust system automation.",
-            gaId: '',
-            maintenanceMode: false
-        };
+    try {
+        const configRef = ref(db, 'config');
+        const snapshot = await withTimeout(get(configRef), 'config read');
+        if (snapshot.exists()) return snapshot.val();
+    } catch (err) {
+        console.warn('[data] Firebase config unavailable, using defaults:', err.message);
     }
-    return data;
+    return { ...DEFAULT_CONFIG };
 }
 
 export async function saveConfig(config) {
@@ -86,11 +111,7 @@ export async function saveConfig(config) {
 
 export const handlePasswordReset = async () => {
     const auth = getAuth();
-    if (!auth.currentUser?.email) return;
-    try {
-        await sendPasswordResetEmail(auth, auth.currentUser.email);
-        alertMessage('Reset link sent to your email', 'success');
-    } catch (err) {
-        alertMessage('Error sending reset link', 'error');
-    }
+    const email = auth.currentUser?.email;
+    if (!email) throw new Error('No authenticated email is available');
+    await sendPasswordResetEmail(auth, email);
 };

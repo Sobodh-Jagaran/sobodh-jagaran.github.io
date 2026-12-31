@@ -1,0 +1,126 @@
+{
+    "hero": {
+        "title": "SOBODH JAGARAN",
+        "subtitle": "SYSTEMS ARCHITECT & SOFTWARE ENGINEER",
+        "slogan": "Don't Just Write Code. Architect Reliability.",
+        "avatar": ""
+    },
+    "contact": {
+        "phone": "+27 81 7372 497",
+        "email": "sobodh10@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/sobodh-jagaran/",
+        "resumeLink": "/assets/sobodh_jagaran_resume.pdf"
+    },
+        "summary": {
+        "title": "EXECUTIVE SUMMARY",
+        "icon": "terminal",
+        "paragraphs": [
+            "Senior software engineer and systems architect with 13 years of software development experience, including 5 years leading complex system architecture and backend modernisations.",
+            "Experienced in high-throughput data processing, legacy monolithic system refactoring, IoT edge hardware integrations and spec-driven, AI-assisted development. Specialising in domain-driven design, clean repository pattern implementations and high-performance microservices. Client names, source code and internal system names are omitted under NDA; the summaries describe scope and outcomes only."
+        ]
+    },
+    "capabilities": {
+        "title": "CORE CAPABILITIES",
+        "items": [
+            {
+                "title": "Backend Development",
+                "icon": "server",
+                "color": "red-500",
+                "skills": ["Java", "JavaScript", "C# (.NET Core)", "C++", "PHP"]
+            },
+            {
+                "title": "Frontend Development",
+                "icon": "code",
+                "color": "orange-500",
+                "skills": ["Java (JavaFX/Swing)", "C# (WPF/WinForms)", "TypeScript/JavaScript (Angular, Vue, React, Ionic)", "HTML/CSS3"]
+            },
+            {
+                "title": "Data & Database Design",
+                "icon": "database",
+                "color": "yellow-500",
+                "skills": ["Data Modeling (ERD)", "SQL Server", "PostgreSQL", "MySQL", "SQLite", "MongoDB", "T-SQL / Stored Procedures"]
+            },
+            {
+                "title": "Automation",
+                "icon": "bot",
+                "color": "green-500",
+                "skills": ["Selenium (Java/C#)", "Advanced UI Automation", "ETL Processing", "Data Sniffing"]
+            },
+            {
+                "title": "Cloud & DevOps",
+                "icon": "cloud",
+                "color": "indigo-500",
+                "skills": [
+                    "CI/CD Pipelines (Jenkins/GitLab)",
+                    "Docker/Containerization",
+                    "AWS/Azure Fundamentals",
+                    "System Monitoring/Alerting"
+                ]
+            },
+            {
+                "title": "Architectural Design",
+                "icon": "tower-control",
+                "color": "purple-500",
+                "skills": ["Scalable Design", "System Integration", "High Reliability", "Git/Version Control"]
+            }
+        ]
+    },
+    "experience": {
+        "title": "PROFESSIONAL EXPERIENCE",
+        "intro_note": "Client names, source code and internal project names are omitted under NDA. These summaries describe the kind of work delivered, the systems involved and the outcomes — nothing proprietary.",
+        "items": [
+            {
+                "title": "Senior Software Developer — Production Systems",
+                "icon": "briefcase",
+                "target": "Senior Software Developer | Electronics & Software Solutions",
+                "description": "* Full-stack software design, development, and integration across **web, desktop, and mobile** applications.\n* Integrated hardware devices and shop-floor data into software systems to improve product functionality and reporting.\n* Maintained and modernized long-lived code bases, improving stability, security, and performance.\n* Contributed across the full lifecycle: requirements, design, implementation, integration, deployment, and support.\n* Applied **C#, .NET Core, Java, PHP/Laravel, and JavaScript** across production systems.",
+                "tags": ["January 2019 – Present (Current)"]
+            },
+            {
+                "title": "Software Developer — Regulated Systems",
+                "icon": "briefcase",
+                "target": "Software Developer | Compliance & Financial Crime",
+                "description": "* Full-stack development, maintenance, and system analysis using **C#, .NET Framework, and .NET Core**.\n* Built an e-commerce and delivery workflow solo in three months using **ASP.NET Core and Azure SQL**, including a data ingestion tool for catalog management.\n* Provided QA and integration support on compliance platforms and device-integration systems.\n* Delivered customer-facing commerce and mobile support work, closing outstanding defects and requirements.\n* Mentored a junior developer through complex implementation and debugging work.",
+                "tags": ["January 2018 – December 2018"]
+            },
+            {
+                "title": "IT Programmer — Marketing Platforms",
+                "icon": "briefcase",
+                "target": "IT Programmer | Lead & CRM Systems",
+                "description": "* Managed full-stack development, maintenance, and hosting for multiple web properties and mobile applications.\n* Built a cross-platform lead-capture mobile app with an **Ionic** front end, **Slim PHP** API, and **Salesforce CRM** integration.\n* Developed CRM-style website features and a web-based search engine using **Laravel** and **MySQL**.\n* Engineered a Java-based processing workflow that validated and normalised more than **3 million lead records** before database import.",
+                "tags": ["February 2016 – November 2017"]
+            },
+            {
+                "title": "Developer — Web & Mobile Platforms",
+                "icon": "briefcase",
+                "target": "Developer | Web Development & Digital Marketing",
+                "description": "* Built a mobile tournament application with **Ionic** and **Firebase**.\n* Developed and maintained customer websites using **OpenCart** and **WordPress**.\n* Contributed to the first phase of a web platform before relocating.",
+                "tags": ["March 2015 – December 2015"]
+            },
+            {
+                "title": "Tester & Automation Tester",
+                "icon": "briefcase",
+                "target": "Tester & Automation Tester | IT",
+                "description": "* Performed manual and automated software testing using **Selenium and Java**.",
+                "tags": ["July 2014 – October 2014"]
+            }
+        ]
+    },
+    "insights": {
+        "title": "ARCHITECT INSIGHTS",
+        "items": []
+    },
+    "projects": {
+        "title": "PROJECT HIGHLIGHTS",
+        "intro_note": "Specific systems and source code cannot be shown under NDA. The experience summaries above describe scope and outcomes without exposing client work.",
+        "items": []
+    },
+    "footer": {
+        "cta": "ACCESS GRANTED: Collaboration Ready",
+        "message": "Problem-solving, architectural clarity, and system reliability define my engineering approach. Let's discuss how my 10+ years of polyglot experience can deliver a robust solution for you.",
+        "contactButton": {
+            "text": "INITIATE CONTACT",
+            "href": "mailto:sobodh10@gmail.com"
+        }
+    }
+}

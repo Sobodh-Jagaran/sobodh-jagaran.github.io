@@ -1,3 +1,5 @@
+import { navigateTo, withBase } from '../services/router.js';
+
 export const el = (tag, props = {}, children = []) => {
     const element = document.createElement(tag);
     Object.entries(props).forEach(([key, value]) => {
@@ -26,6 +28,44 @@ export const el = (tag, props = {}, children = []) => {
 
 export const icon = (iconName, className = '') => {
     return el('i', { 'data-lucide': iconName, class: `${className}`  });
+};
+
+/**
+ * Lucide replaces <i data-lucide> with <svg> in place. Re-running it is safe:
+ * after the first pass there are no matching <i> nodes left to duplicate.
+ */
+export const refreshIcons = () => {
+    if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+    }
+};
+
+/**
+ * Build an anchor that uses the router for site-internal paths but stays a
+ * real link for crawlers, middle-click, ctrl-click and no-JS.
+ */
+export const link = (href, children, props = {}) => {
+    const internal = typeof href === 'string'
+        && href.startsWith('/')
+        && !href.startsWith('//');
+    const opensNewTab = props.target === '_blank';
+
+    const anchor = el('a', {
+        ...props,
+        href: internal ? withBase(href) : href,
+        ...(internal && !opensNewTab ? { 'data-nav': href.split(/[?#]/)[0] } : {}),
+    }, children);
+
+    if (!internal || opensNewTab) return anchor;
+
+    anchor.addEventListener('click', (event) => {
+        if (event.defaultPrevented) return;
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        navigateTo(href);
+    });
+
+    return anchor;
 };
 
 export const InputGroup = (label, name, value, type = 'text', placeholder = '', options = {}) => {

@@ -133,7 +133,6 @@ const renderActivityItem = (title, desc, time) => {
         ])
     ]);
 };
-
 const renderCheckItem = (text, isDone) => {
     return el('div', { class: 'flex items-center gap-3' }, [
         el('div', { 

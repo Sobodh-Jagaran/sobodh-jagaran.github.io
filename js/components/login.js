@@ -1,5 +1,5 @@
 import { clear, el, icon, mount } from '../utils/dom.js';
-import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+import { getAuth, signInWithEmailAndPassword } from 'firebase/auth';
 import { navigateTo } from '../services/router.js';
 
 const ADMIN_EMAIL = import.meta.env.VITE_ADMIN_EMAIL;

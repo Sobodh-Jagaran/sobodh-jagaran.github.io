@@ -86,7 +86,14 @@ const renderActiveTab = (onRefresh) => {
                 el('p', { class: 'text-sm text-gray-400' }, `Authenticated as: ${currentUser.email}`),
                 el('button', {
                     type: 'button',
-                    onclick: handlePasswordReset,
+                    onclick: async () => {
+                        try {
+                            await handlePasswordReset();
+                            alertMessage('Reset link sent to your email', 'success');
+                        } catch (err) {
+                            alertMessage('Error sending reset link', 'error');
+                        }
+                    },
                     class: 'w-full py-4 bg-red-500/10 text-red-400 hover:bg-red-500 hover:text-white rounded-2xl text-xs font-bold transition-all border border-red-500/20'
                 }, 'Send Password Reset Email')
             ])
@@ -119,7 +126,7 @@ const handleSave = async (onRefresh) => {
     isSaving = true;
     onRefresh();
     try {
-        saveConfig(configData);
+        await saveConfig(configData);
         alertMessage('Configuration updated successfully', 'success');
     } catch (err) {
         alertMessage('Failed to save configuration', 'error');

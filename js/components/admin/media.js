@@ -266,6 +266,15 @@ const handleFileSelect = (e) => {
   const file = e.target.files[0];
   if (!file) return;
   e.target.value = '';
+  const MAX_MEDIA_BYTES = 1024 * 1024;
+  if (!file.type.startsWith('image/')) {
+    alert('Please select an image file.');
+    return;
+  }
+  if (file.size > MAX_MEDIA_BYTES) {
+    alert('Images must be 1 MB or smaller.');
+    return;
+  }
   const reader = new FileReader();
   reader.onload = async () => {
     const previewAsset = {
@@ -275,10 +284,17 @@ const handleFileSelect = (e) => {
       type: 'image',
       _temp: true
     };
-    assets.unshift(previewAsset);
+    const previousAssets = assets;
+    assets = [previewAsset, ...assets];
     selectedAsset = previewAsset;
-    await saveMediaAssets(assets);
-    refreshAllMediaViews();
+    try {
+      await saveMediaAssets(assets);
+      refreshAllMediaViews();
+    } catch (error) {
+      assets = previousAssets;
+      selectedAsset = null;
+      alert(`Upload failed: ${error.message}`);
+    }
   };
   reader.readAsDataURL(file);
 };

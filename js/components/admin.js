@@ -46,7 +46,7 @@ const renderAdminNav = () => {
                 renderModuleLink('media', 'image', 'Media'),
                 renderModuleLink('settings', 'settings', 'Settings'),
             ]),
-                el('button', {
+            el('button', {
                 onclick: () => navigateTo('/'),
                 class: 'flex items-center gap-2 px-4 py-2 bg-blue-600/10 text-blue-400 hover:bg-blue-600 hover:text-white rounded-xl transition-all text-xs font-bold uppercase tracking-widest'
             }, [icon('external-link', 'w-3 h-3'), 'View Portfolio']),

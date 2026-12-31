@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .flow{stroke:#3b82f6;stroke-dasharray:4 9}
+    .box{fill:#161b22}
+    @media (prefers-reduced-motion:no-preference){
+      .flow{animation:flow 1.6s linear infinite}
+      .ring{animation:pulse 2.8s ease-in-out infinite;transform-origin:140px 110px}
+    }
+    @keyframes flow{to{stroke-dashoffset:-26}}
+    @keyframes pulse{50%{transform:scale(1.12);opacity:.35}}
+  </style>
+  <path class="flow" d="M118 93 76 62"/>
+  <path class="flow" d="M164 98 204 74"/>
+  <path class="flow" d="M140 140v30"/>
+  <circle class="ring" cx="140" cy="110" r="38" stroke-opacity=".7"/>
+  <circle class="box" cx="140" cy="110" r="28"/>
+  <path stroke="#22c55e" stroke-width="4" d="m128 111 8 8 16-17"/>
+  <rect class="box" x="12" y="18" width="82" height="60" rx="8"/>
+  <path d="M12 34h82M22 26h1M30 26h1M24 48h42M24 62h28"/>
+  <path class="box" d="M202 30v44c0 6 14 11 31 11s31-5 31-11V30"/>
+  <ellipse class="box" cx="233" cy="30" rx="31" ry="11"/>
+  <path d="M202 52c0 6 14 11 31 11s31-5 31-11"/>
+  <rect class="box" x="112" y="170" width="56" height="40" rx="6"/>
+  <rect x="128" y="182" width="24" height="16" rx="2"/>
+  <path d="M104 180h8M104 200h8M168 180h8M168 200h8"/>
+</svg>
