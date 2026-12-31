@@ -11,98 +11,218 @@
         "linkedin": "https://www.linkedin.com/in/sobodh-jagaran/",
         "resumeLink": "/assets/sobodh_jagaran_resume.pdf"
     },
-        "summary": {
-        "title": "EXECUTIVE SUMMARY",
+    "summary": {
+        "title": "About me",
         "icon": "terminal",
         "paragraphs": [
-            "Senior software engineer and systems architect with 13 years of software development experience, including 5 years leading complex system architecture and backend modernisations.",
-            "Experienced in high-throughput data processing, legacy monolithic system refactoring, IoT edge hardware integrations and spec-driven, AI-assisted development. Specialising in domain-driven design, clean repository pattern implementations and high-performance microservices. Client names, source code and internal system names are omitted under NDA; the summaries describe scope and outcomes only."
+            "I’m a senior software engineer and systems architect with 13 years of experience, including 5 years leading system architecture and modernising older systems.",
+            "I build web, desktop and mobile software, connect it to hardware and other systems, and keep it working once it’s live."
         ]
     },
     "capabilities": {
         "title": "CORE CAPABILITIES",
         "items": [
             {
-                "title": "Backend Development",
-                "icon": "server",
-                "color": "red-500",
-                "skills": ["Java", "JavaScript", "C# (.NET Core)", "C++", "PHP"]
-            },
-            {
-                "title": "Frontend Development",
+                "title": "Languages",
                 "icon": "code",
-                "color": "orange-500",
-                "skills": ["Java (JavaFX/Swing)", "C# (WPF/WinForms)", "TypeScript/JavaScript (Angular, Vue, React, Ionic)", "HTML/CSS3"]
-            },
-            {
-                "title": "Data & Database Design",
-                "icon": "database",
-                "color": "yellow-500",
-                "skills": ["Data Modeling (ERD)", "SQL Server", "PostgreSQL", "MySQL", "SQLite", "MongoDB", "T-SQL / Stored Procedures"]
-            },
-            {
-                "title": "Automation",
-                "icon": "bot",
-                "color": "green-500",
-                "skills": ["Selenium (Java/C#)", "Advanced UI Automation", "ETL Processing", "Data Sniffing"]
-            },
-            {
-                "title": "Cloud & DevOps",
-                "icon": "cloud",
-                "color": "indigo-500",
+                "color": "red-500",
                 "skills": [
-                    "CI/CD Pipelines (Jenkins/GitLab)",
-                    "Docker/Containerization",
-                    "AWS/Azure Fundamentals",
-                    "System Monitoring/Alerting"
+                    "Java",
+                    "JavaScript",
+                    "TypeScript",
+                    "C#",
+                    "C++",
+                    "PHP",
+                    "Python",
+                    "SQL",
+                    "HTML",
+                    "CSS"
                 ]
             },
             {
-                "title": "Architectural Design",
-                "icon": "tower-control",
+                "title": "Backend Frameworks & Architectures",
+                "icon": "server",
+                "color": "orange-500",
+                "skills": [
+                    ".NET Core",
+                    ".NET Framework",
+                    "Laravel",
+                    "Slim PHP",
+                    "Node.js",
+                    "Express",
+                    "Java Servlets",
+                    "CDI (Weld)",
+                    "REST Microservices",
+                    "Domain-Driven Design (DDD)",
+                    "Quartz Scheduling",
+                    "JDBC",
+                    "Multithreading & Concurrency"
+                ]
+            },
+            {
+                "title": "Databases & Data",
+                "icon": "database",
+                "color": "yellow-500",
+                "skills": [
+                    "MS SQL Server",
+                    "MySQL",
+                    "Azure SQL",
+                    "SQLite",
+                    "PostgreSQL",
+                    "MongoDB",
+                    "CouchDB",
+                    "Data Replication",
+                    "Caching (Caffeine)"
+                ]
+            },
+            {
+                "title": "Integration & Protocols",
+                "icon": "plug",
+                "color": "green-500",
+                "skills": [
+                    "TCP/IP Sockets",
+                    "UDP",
+                    "WebSockets",
+                    "Serial Communication",
+                    "Modbus",
+                    "FTP/FTPS",
+                    "SFTP",
+                    "REST",
+                    "JSON"
+                ]
+            },
+            {
+                "title": "Frontend & Mobile",
+                "icon": "monitor-smartphone",
+                "color": "indigo-500",
+                "skills": [
+                    "Angular",
+                    "Vue",
+                    "React",
+                    "Ionic",
+                    "Bootstrap",
+                    "Tailwind CSS",
+                    "Material Design",
+                    "Java Swing",
+                    "ES Modules",
+                    "SVG",
+                    "Google Maps API"
+                ]
+            },
+            {
+                "title": "Hardware & IoT",
+                "icon": "cpu",
                 "color": "purple-500",
-                "skills": ["Scalable Design", "System Integration", "High Reliability", "Git/Version Control"]
+                "skills": [
+                    "Device Controllers",
+                    "Sensors",
+                    "Bootloaders",
+                    "Serial Devices"
+                ]
+            },
+            {
+                "title": "Security & Messaging",
+                "icon": "shield",
+                "color": "red-500",
+                "skills": [
+                    "JWT",
+                    "Password Hashing (bcrypt)",
+                    "HMAC Request Signing",
+                    "Encryption",
+                    "TLS",
+                    "Code Signing",
+                    "Firebase push notifications",
+                    "Email Services"
+                ]
+            },
+            {
+                "title": "DevOps & Automation",
+                "icon": "bot",
+                "color": "orange-500",
+                "skills": [
+                    "Git",
+                    "GitHub Actions",
+                    "Docker",
+                    "Automation Testing (Selenium)",
+                    "Shell Scripting (PowerShell, Bash, Windows Batch)",
+                    "Maven",
+                    "Ant",
+                    "Vite",
+                    "Apache Tomcat",
+                    "JUnit",
+                    "ESLint",
+                    "Log4j",
+                    "jpackage",
+                    "launch4j",
+                    "apiDoc"
+                ]
+            },
+            {
+                "title": "AI & Engineering Practices",
+                "icon": "sparkles",
+                "color": "yellow-500",
+                "skills": [
+                    "OpenCode",
+                    "Copilot",
+                    "Devin",
+                    "Claude Code",
+                    "Spec-Driven Development",
+                    "Architecture Decision Records",
+                    "Knowledge-Graph Code Analysis",
+                    "Graphify",
+                    "Mermaid"
+                ]
             }
         ]
     },
     "experience": {
-        "title": "PROFESSIONAL EXPERIENCE",
-        "intro_note": "Client names, source code and internal project names are omitted under NDA. These summaries describe the kind of work delivered, the systems involved and the outcomes — nothing proprietary.",
+        "title": "ENTERPRISE PROFESSIONAL EXPERIENCE",
+        "intro_note": "Client and project names are left out under NDA.",
         "items": [
             {
-                "title": "Senior Software Developer — Production Systems",
+                "title": "Senior Software Developer",
                 "icon": "briefcase",
-                "target": "Senior Software Developer | Electronics & Software Solutions",
-                "description": "* Full-stack software design, development, and integration across **web, desktop, and mobile** applications.\n* Integrated hardware devices and shop-floor data into software systems to improve product functionality and reporting.\n* Maintained and modernized long-lived code bases, improving stability, security, and performance.\n* Contributed across the full lifecycle: requirements, design, implementation, integration, deployment, and support.\n* Applied **C#, .NET Core, Java, PHP/Laravel, and JavaScript** across production systems.",
-                "tags": ["January 2019 – Present (Current)"]
+                "target": "Electronics & Software Solutions",
+                "description": "* Design and build of **web, desktop and mobile** software, from requirements to support.\n* Connect hardware devices and shop-floor data to software and reports.\n* Modernise long-lived code to make it more stable, secure and faster.",
+                "tags": [
+                    "2019 – Present"
+                ]
             },
             {
-                "title": "Software Developer — Regulated Systems",
+                "title": "Software Developer",
                 "icon": "briefcase",
-                "target": "Software Developer | Compliance & Financial Crime",
-                "description": "* Full-stack development, maintenance, and system analysis using **C#, .NET Framework, and .NET Core**.\n* Built an e-commerce and delivery workflow solo in three months using **ASP.NET Core and Azure SQL**, including a data ingestion tool for catalog management.\n* Provided QA and integration support on compliance platforms and device-integration systems.\n* Delivered customer-facing commerce and mobile support work, closing outstanding defects and requirements.\n* Mentored a junior developer through complex implementation and debugging work.",
-                "tags": ["January 2018 – December 2018"]
+                "target": "Compliance & Financial Crime",
+                "description": "* Built an e-commerce and delivery system solo in three months.\n* Supported compliance platforms and device integrations, and mentored a junior developer.",
+                "tags": [
+                    "2018"
+                ]
             },
             {
-                "title": "IT Programmer — Marketing Platforms",
+                "title": "IT Programmer",
                 "icon": "briefcase",
-                "target": "IT Programmer | Lead & CRM Systems",
-                "description": "* Managed full-stack development, maintenance, and hosting for multiple web properties and mobile applications.\n* Built a cross-platform lead-capture mobile app with an **Ionic** front end, **Slim PHP** API, and **Salesforce CRM** integration.\n* Developed CRM-style website features and a web-based search engine using **Laravel** and **MySQL**.\n* Engineered a Java-based processing workflow that validated and normalised more than **3 million lead records** before database import.",
-                "tags": ["February 2016 – November 2017"]
+                "target": "Lead & CRM Systems",
+                "description": "* Built websites, a mobile lead app and a workflow that cleaned over **3 million records**.",
+                "tags": [
+                    "2016 – 2017"
+                ]
             },
             {
-                "title": "Developer — Web & Mobile Platforms",
+                "title": "Developer",
                 "icon": "briefcase",
-                "target": "Developer | Web Development & Digital Marketing",
-                "description": "* Built a mobile tournament application with **Ionic** and **Firebase**.\n* Developed and maintained customer websites using **OpenCart** and **WordPress**.\n* Contributed to the first phase of a web platform before relocating.",
-                "tags": ["March 2015 – December 2015"]
+                "target": "Web Development & Digital Marketing",
+                "description": "* Built a mobile app and customer websites.",
+                "tags": [
+                    "2015"
+                ]
             },
             {
                 "title": "Tester & Automation Tester",
                 "icon": "briefcase",
-                "target": "Tester & Automation Tester | IT",
-                "description": "* Performed manual and automated software testing using **Selenium and Java**.",
-                "tags": ["July 2014 – October 2014"]
+                "target": "Software testing",
+                "description": "* Manual and automated testing with Selenium and Java.",
+                "tags": [
+                    "2014"
+                ]
             }
         ]
     },
@@ -116,11 +236,20 @@
         "items": []
     },
     "footer": {
-        "cta": "ACCESS GRANTED: Collaboration Ready",
-        "message": "Problem-solving, architectural clarity, and system reliability define my engineering approach. Let's discuss how my 10+ years of polyglot experience can deliver a robust solution for you.",
+        "cta": "",
+        "message": "Tell me what you need and I’ll reply with questions or an estimate.",
         "contactButton": {
-            "text": "INITIATE CONTACT",
+            "text": "Message me on WhatsApp",
             "href": "mailto:sobodh10@gmail.com"
         }
+    },
+    "education": {
+        "title": "Education",
+        "items": [
+            {
+                "title": "BSc Computer Science and Information Technology",
+                "detail": "University of KwaZulu-Natal, Pietermaritzburg · 2014"
+            }
+        ]
     }
 }

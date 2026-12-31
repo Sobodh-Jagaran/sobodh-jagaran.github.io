@@ -10,7 +10,7 @@ const { categories } = services;
 const intro = () =>
   el('div', { class: 'profile' }, [
     el('div', { class: 'wrap profile-inner' }, [
-      el('img', { class: 'profile-photo', src: '/assets/profile_pic.png', alt: site.name }),
+      el('img', { class: 'profile-photo', src: '/assets/profile_pic_480.jpg', alt: site.name }),
       el('div', {}, [
         el('div', { class: 'profile-name' }, resume.hero.title),
         el('div', { class: 'profile-role' }, resume.hero.subtitle),
