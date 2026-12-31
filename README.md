@@ -4,8 +4,8 @@ This repo is a small clean-URL SPA served by GitHub Pages. The header and footer
 
 | URL | View | Job |
 |---|---|---|
-| `/` | `js/views/landing.js` | **Business landing page.** Sells fixed-price website fixes. This is what you send customers. |
-| `/services` | `js/views/services.js` | **Offer ladder.** All ten fixed-price offers and their WhatsApp CTAs. |
+| `/` | `js/views/landing.js` | **Business landing page.** Sells website fixes and small business software. This is what you send customers. |
+| `/services` | `js/views/services.js` | **Services.** The six services, their prices and WhatsApp CTAs. |
 | `/about` | `js/views/about.js` | **CV view.** Data-driven profile, capabilities and NDA-safe experience summaries. |
 | `/admin` | lazy admin chunk | **Optional editor.** The only route that may load Firebase. |
 | `/admin/login` | lazy login chunk | Firebase email/password sign-in. |
@@ -16,40 +16,18 @@ Public views are static at runtime: they read bundled JSON and never initialise 
 
 ---
 
-## The offer ladder
+## The services
 
-Ten offers — and ten is the ceiling. The page is ordered the way a customer actually moves: something is broken, or something is suspected of being broken; then they want it watched, then improved, then extended.
+| Service | Price |
+|---|---|
+| Emergency Fix | R650 per hour |
+| One-Page Website | from R2,500, quoted first |
+| Website Care Plan | from R2,500 per month, 4 hours of changes |
+| Small Automation | R650 per hour |
+| Data & Reporting | R650 per hour |
+| Legacy System Rescue | R650 per hour |
 
-| # | Offer | Price | The job it does |
-|---|---|---|---|
-| 1 | Emergency Fix | R750 per problem, 24h | the fire. **Flagged "Most booked"** |
-| 2 | Website Health Audit | R450, 48h | technical diagnosis → sells the fix |
-| 3 | Business Systems Review | R650, 3 days | operational diagnosis → sells the automation |
-| 4 | Speed & SEO Fix | R1 200, 3 days | fixes what the audit found |
-| 5 | Website Care Plan | R750/month | recurring revenue, keeps the site alive |
-| 6 | Small Automation | from R950 | manual work removed |
-| 7 | Data & Reporting | from R1 500 | the numbers, without the spreadsheet |
-| 8 | One-Page Website | from R2 500 | the build |
-| 9 | AI Integration | from R3 500 | the frontier |
-| 10 | Legacy System Rescue | from R4 500 | the old system nobody else will touch. **Full-width flagship** |
-
-**Why ten and not eleven.** Every card competes for the same click. Past roughly ten, the buyer stops reading and starts skimming, and the cheapest card wins by default — which is the wrong card. Ten is also the point where the ladder covers the full lifecycle: diagnose, fix, watch, automate, report, build, extend, rescue. An eleventh offer would be a variation of one of these, not a new need.
-
-**Why each of the last three exists.**
-- **Speed & SEO Fix** — the audit produces a fix list; without this card the list has no price attached and the audit dead-ends. One is diagnosis, the other is treatment.
-- **Data & Reporting** — the offer most small businesses recognise instantly ("I have six spreadsheets") and the one that best uses the SQL background.
-- **Legacy System Rescue** — the top of the ladder, and the only card that no junior freelancer can copy. "Nobody will work on it" is the exact sentence that sends this work your way.
-
-**Why two "pay me to look" products.** They share a mechanic — a written report, and the fee credited against the next job — but not a subject:
-
-- **Website Health Audit** is about **the site**: speed, SSL, SEO, forms, plugin risk. The deliverable is a fix list.
-- **Business Systems Review** is about **the business**: how quotes get written, how invoices get chased, where leads die between WhatsApp and a spreadsheet. The deliverable is a plan, and it usually ends in an automation quote.
-
-They are deliberately kept as two cards, and their bullets must never be allowed to blur. If both start mentioning "slow processes" or "reports", the page asks the buyer to choose between two things that look identical, and loses the click. Test after editing: read the two cards with their titles covered. You should still be able to tell which one is about software and which one is about admin.
-
-**Why Tutoring was dropped.** It was the only R300 offer, and it made the page speak to two markets: students (no budget, lots of time) and small businesses (budget, no time). It also dragged `priceRange` in the structured data down to R300, anchoring every quote against student rates. With it gone, the floor is R450.
-
-**Why AI Integration is "from" and scoped.** AI work has no natural boundary — every job can absorb a week of prompt-tuning. The card sells exactly one integration against one written acceptance test, and the price is "from" precisely because the second integration is a new quote.
+Hourly pricing is the default, with an estimate before work starts. A set price is used only where the work is clearly defined.
 
 ---
 
@@ -59,9 +37,7 @@ They are deliberately kept as two cards, and their bullets must never be allowed
 
 **Price drift is guarded.** `social/*.md` quotes these prices by hand. `npm run check` fails if a catalogue contains a number that isn't in `services.json`, or if it omits an offer. It does not generate the copy — the ads need to read like a person wrote them — it only catches stale numbers. Run it after any price edit.
 
-Adding or removing an offer needs no code change: edit the array. `js/views/services.js` renders whatever is in `content/services.json`; `css/tailwind.css` makes a partial last row span the grid. Cap stays at ten offers.
-
-
+Adding or removing an offer needs no code change: edit the array. `js/views/services.js` renders whatever is in `content/services.json`; `css/tailwind.css` makes a partial last row span the grid. 
 
 ---
 
@@ -73,7 +49,7 @@ Adding or removing an offer needs no code change: edit the array. `js/views/serv
 ├── 404.html                <-- GENERATED copy of index.html for deep links.
 ├── content/                <-- the data you edit
 │   ├── site.json           <-- identity, contact, hours, meta, WhatsApp messages
-│   ├── services.json       <-- the ten offers: prices, bullets, CTA copy
+│   ├── services.json       <-- the six services: prices, bullets, CTA copy
 │   └── resume.json         <-- CV data used by /about
 ├── html/
 │   ├── shell.html          <-- SOURCE shell: header, footer, #view, build tokens.
@@ -212,7 +188,7 @@ git push
 Check afterwards:
 
 1. `https://sobodh-jagaran.github.io/` — landing renders, no price cards
-2. `https://sobodh-jagaran.github.io/services` — ten cards in ladder order, correct prices, 14 WhatsApp links
+2. `https://sobodh-jagaran.github.io/services` — six service cards with correct prices and WhatsApp buttons
 3. `https://sobodh-jagaran.github.io/about` — CV panels, NDA-safe experience, download link
 4. Refresh each deep link and confirm it still renders (the `404.html` fallback)
 5. In-app header nav, back and forward work without a full reload

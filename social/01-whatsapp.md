@@ -1,308 +1,246 @@
-# WhatsApp — profile, status posts, broadcasts, DMs
+# WhatsApp — profile, status posts, broadcasts, messages
 
-WhatsApp is your highest-conversion channel in South Africa. No algorithm, no ad spend, and the reader already knows you. Everything below assumes **WhatsApp Business** (free app, separate from normal WhatsApp).
+Use **WhatsApp Business** (free, separate from normal WhatsApp).
 
 ---
 
-## 1. Set up the Business profile (5 minutes)
+## 1. Business profile
 
 **Business name**
 ```
-Sobodh Jagaran — Website Fixes
+Sobodh Jagaran — Website & Software Help
 ```
 
-**Category**
-```
-Software Company
-```
-(Alternative if you want local search: `Computer Repair Service`)
+**Category:** `Software Company`
 
 **Description** (max 256 characters)
 ```
-Fixed-price website fixes. Broken checkout, dead forms, slow sites, expired SSL, WordPress problems — quoted today, fixed overnight. 10+ years in production systems. C#, .NET, Java, PHP, React. PMB & remote across SA.
+Website fixes, business software and automation. 13 years of experience. R650 per hour, one-page websites from R2,500. You get an estimate before I start. Pietermaritzburg & remote across SA.
 ```
 
-**Address**
-```
-Pietermaritzburg, KwaZulu-Natal
-```
-Leave the street blank if you work from home — set it to "service area" only.
+**Address:** `Pietermaritzburg, KwaZulu-Natal` (service area only)
 
 **Business hours**
 ```
 Mon–Fri 17:00–21:00
 Sat–Sun 08:00–18:00
 ```
-Add a greeting message so the 20:00 enquiry doesn't feel ignored.
 
 **Greeting message**
 ```
-Hi 👋 Thanks for messaging Sobodh Jagaran — Website Fixes.
+Hi 👋 Thanks for messaging Sobodh Jagaran.
 
-Tell me what's broken and I'll send you a fixed price today. A screenshot or the URL is enough.
+Tell me what's broken or what you need. A screenshot or the web address is enough. I'll reply with questions or an estimate.
 
-Fixed prices:
-• Emergency Fix — R750
-• Website Health Audit — R450
-• Care Plan — R750/month
-• Full price list: sobodh-jagaran.github.io
+• Fixes, automation, reports and older systems — R650 per hour
+• One-page website — from R2,500
+• Website care plan — from R2,500 per month
 
-I reply evenings and weekends, and most fixes are delivered overnight.
+I reply evenings and weekends.
 ```
 
 **Away message**
 ```
-Thanks for the message — I'm at work during the day and reply from 17:00. If it's urgent, send the details anyway and I'll get to it tonight.
+Thanks for the message. I reply from 17:00 on weekdays. Send the details and I'll look tonight.
 ```
 
-**Catalogue** — add these 10 items so customers can browse without asking.
+**Catalogue**
 
-| Item name | Price | Description |
+| Item | Price | Description |
 |---|---|---|
-| Emergency Website Fix | R750 | One problem, diagnosed and fixed within 24 hours. Checkout, forms, logins, SSL, DNS, WordPress cleanup. |
-| Website Health Audit | R450 | 10-point written report on the site: speed, mobile, SEO, security, backups, broken links. Credited back if you book a fix. |
-| Business Systems Review | R650 | Written plan on how the business runs: quotes, invoices, follow-ups, bookings, stock. Where leads die. Credited against your first automation. |
-| Speed & SEO Fix | R1200 | Make the site fast: images, caching, dead scripts, Core Web Vitals, titles and meta. Before-and-after numbers in writing. |
-| Website Care Plan | R750 | Monthly backups, updates, uptime + SSL monitoring, 1 hour of changes, priority support. |
-| Small Automation | R950 | Stop doing it by hand. Spreadsheet reports, invoices, scraping, WhatsApp alerts. |
-| Data & Reporting | R1500 | One dashboard instead of six spreadsheets. Reads Excel, Google Sheets, SQL or your accounting export. |
-| One-Page Website | R2500 | Copy, design, build, domain, hosting, SSL, analytics. Live in 5 working days. |
-| AI Integration | R3500 | One AI job, fixed scope, with a written test it must pass. Support assistant on your own documents, invoice/PDF data extraction. |
-| Legacy System Rescue | R4500 | Old PHP, .NET Framework or Access systems nobody else will touch. Stabilised first, then a modernisation plan. |
+| Emergency Fix | R650 per hour | Broken pages, forms, checkout or logins. SSL, domain and email problems. |
+| One-Page Website | from R2,500 | Copy, design and build. Domain, hosting and SSL set up. |
+| Website Care Plan | from R2,500 | Per month. Backups, updates, monitoring and 4 hours of small changes. |
+| Small Automation | R650 per hour | Stop copying between spreadsheets. Invoices, reports and alerts. |
+| Data & Reporting | R650 per hour | One dashboard instead of many sheets. |
+| Legacy System Rescue | R650 per hour | Old PHP, .NET or Access systems, changed in safe steps. |
 
-**Profile photo** — use `assets/logo_solid.png` (already in the repo).
-**Cover photo** — a clean screenshot of the website hero on a phone. Take it tonight.
+**Profile photo:** `assets/logo_solid.png`
+**Cover photo:** a screenshot of the website on a phone.
 
 ---
 
-## 2. STATUS POSTS — the main event
+## 2. Status posts
 
-Status is your 24-hour billboard. Everyone who has your number sees it. Post **one or two a day**, never more.
+Keep them under about 250 characters. One or two a day at most.
 
-**How to post:** WhatsApp → Status → pencil icon → Type → paste → set background to a **dark solid colour** (matches your site) → send.
-
-> Keep them under ~250 characters. Long status text gets skipped.
-
-### Status 1 — the offer (post first)
-
+### Status 1 — the offer
 ```
 Something broken on your website? 🔧
 
-Dead contact form. Broken checkout. Expired SSL. Slow as tar.
+Contact form, checkout, login, SSL.
 
-I fix it overnight. R750 flat.
+R650 per hour, with an estimate before I start.
 
-WhatsApp me 👉 081 7372 497
+WhatsApp 081 7372 497
 ```
 
-### Status 2 — the authority play
-
+### Status 2 — experience
 ```
-10 years writing production code for real businesses.
+13 years writing software for real businesses.
 
 Now taking small jobs after hours:
-🔧 Fix a problem — R750
-🔍 Full site audit — R450
-🛡 Care plan — R750/month
+🔧 Fixes — R650 per hour
+🌐 One-page website — from R2,500
+🛡 Care plan — from R2,500 per month
 
-Reply "INFO" and I'll send the price list.
+Reply "INFO" for details.
 ```
 
-### Status 3 — the free tip (no selling — this one builds trust)
-
+### Status 3 — free tip (no selling)
 ```
 Free tip for business owners 👇
 
 Open your website on your phone. Does it show a 🔒 padlock?
 
-No padlock = Chrome tells every customer "Not secure" before they even read your page.
-
-Takes 15 minutes to fix. If yours is missing, message me.
+No padlock means customers are warned "Not secure". If yours is missing, message me.
 ```
 
-### Status 4 — the referral ask
-
+### Status 4 — referral
 ```
-Know a small business owner whose website looks... tired? 😅
+Know a business owner whose website looks tired or is broken?
 
-Send them my number. I fix broken sites overnight, R750 flat, fixed price before I start.
+Send them my number. I give an estimate before I start.
 
 081 7372 497
 ```
 
-### Status 5 — proof (post after your first job)
-
+### Status 5 — proof (only after a real job)
 ```
-Fixed a client's checkout last night. It had been failing for 3 days — every order lost.
+This week I fixed [what was broken] for a business.
 
-Found it in 40 minutes. Live again by midnight.
+It had been failing for [how long].
 
-If your site is quietly costing you sales, you won't notice until month-end. Message me.
+If something on your site isn't working, message me.
 ```
 
-### Status 6 — the anti-agency positioning
-
+### Status 6 — one person
 ```
-I'm not a web agency.
+No account manager. No long wait for a quote.
 
-No account manager. No 3-week quote turnaround. No R15 000 retainer.
-
-One developer. Answers his own WhatsApp. Fixed price. Done by morning.
+One developer who answers their own WhatsApp.
 
 081 7372 497
 ```
 
-### Status 7 — month-end (good for the 25th–31st)
-
+### Status 7 — month-end
 ```
-Month-end admin driving you mad? 😮‍💨
+Month-end admin driving you mad?
 
-Invoices by hand. Quotes by hand. Stock sheets by hand.
+Invoices, quotes and stock sheets by hand?
 
-I automate that. From R950, done in a week.
-
-Reply "AUTO" and I'll tell you if it's worth doing.
+I can automate it. R650 per hour, estimate first.
 ```
 
-### Status 8 — the local play
-
+### Status 8 — local
 ```
 Pietermaritzburg 📍
 
-Website broken, slow, or just embarrassing?
-I fix it after hours, fixed price, delivered overnight.
-
-Remote anywhere in SA. In person around PMB & Durban.
+Website broken or software giving trouble?
+I help after hours, in PMB or remotely anywhere in SA.
 
 081 7372 497
 ```
 
-**Rotation:** 1 → 3 → 5 → 2 → 6 → 3 → 8. Repeat weekly. Replace #5 with a new real fix each time you do one.
+**Rotation:** 1 → 3 → 2 → 7 → 6 → 3 → 8.
 
 ---
 
-## 3. Broadcast messages (to groups)
+## 3. Broadcast messages
 
-Send to **relevant** groups only — community, complex, small-business, church, alumni, school parents. Read the group rules first; many ban selling. If they do, post a *tip* instead of an offer (Status 3 works).
+Only send to relevant groups, and read their rules first.
 
-### Broadcast A — short
-
+### Short
 ```
-Hi all 👋 Quick one, not spam.
+Hi all 👋
 
-I'm a software developer (10 yrs) and I've opened a few evening slots for small website jobs:
+I'm a software developer (13 years) with a few evening slots for small jobs:
 
-• Fix something broken — R750
-• Full site audit — R450
-• Website care plan — R750/month
+• Fix something broken — R650 per hour
+• One-page website — from R2,500
+• Website care plan — from R2,500 per month
 
-Fixed price, agreed before I start, delivered overnight.
-
-If your site or your business's site needs attention, WhatsApp me: 081 7372 497
+You get an estimate before I start. WhatsApp 081 7372 497
 ```
 
-### Broadcast B — for a group that hates adverts
-
+### For groups that dislike adverts
 ```
 Admin, delete if not allowed 🙏
 
-Useful free thing for anyone with a website: open it on your phone and check for the 🔒 padlock in the address bar.
+A quick check for anyone with a website: open it on your phone and look for the 🔒 padlock.
 
-If it's missing or says "Not secure", Chrome is warning your customers away before they read a word. It's a 15-minute fix and most people don't know it's happening.
+If it's missing or says "Not secure", your visitors are being warned away.
 
-I do this for a living (10 years, software developer in PMB). Happy to check anyone's site free and tell you what's wrong — no obligation.
+Happy to look at anyone's site free and tell you what's wrong.
 
 081 7372 497
 ```
 
 ---
 
-## 4. DM scripts
+## 4. Message scripts
 
-### Warm contact (send 10 of these tonight — highest conversion of anything in this pack)
-
+### Warm contact
 ```
 Hey [Name] 👋 Hope you're well.
 
-Quick one — I've started taking small freelance jobs in the evenings. Website fixes, that kind of thing. Fixed price, done overnight.
+I've started taking small jobs in the evenings: website fixes, small software and automation.
 
-Do you know anyone whose site is broken, slow, or hasn't been touched in years? Even a family business.
-
-No pressure at all — if something comes up, my number's 081 7372 497.
+Do you know anyone whose site is broken or hasn't been touched in years? My number is 081 7372 497.
 ```
 
-### Warm contact, version 2 (if they're likely to have a site themselves)
-
+### Warm contact with a website
 ```
-Hey [Name] — random question. Does your business have a website, and is anyone actually looking after it?
+Hey [Name] — is anyone looking after your business website?
 
-I've started doing after-hours fixes: broken forms, slow pages, expired certificates, that sort of thing. R750 flat, fixed price before I start.
+I do after-hours fixes: broken forms, expired certificates and that sort of thing. R650 per hour, estimate first.
 
-If it's useful, send me the link and I'll tell you honestly whether anything's wrong. Free, no catch.
+Send me the link and I'll tell you if anything looks wrong. Free.
 ```
 
-### Cold DM to a local business (Facebook / Instagram)
-
+### Cold message to a local business
 ```
 Hi [Business name] 👋
 
-I had a look at your site — [one specific, true observation: "the contact form gives an error when I submit it" / "it takes about 8 seconds to load on mobile" / "there's no padlock so Chrome shows 'Not secure'"].
+I looked at your site and noticed [one specific, true observation].
 
-I'm a developer in PMB (10 years). I fix exactly this kind of thing — fixed price, done overnight, no retainer.
-
-Want me to send you a quote? It's free and there's no obligation.
+I'm a developer in PMB with 13 years of experience and I fix this kind of thing. Would you like an estimate?
 
 — Sobodh, 081 7372 497
 ```
 
-> **Only send this if you actually checked the site.** A specific, true observation is the entire pitch. A generic "I can improve your website" gets deleted.
+> Only send this if you really checked the site.
 
-### The quote message (send within an hour of the enquiry)
-
+### The estimate message
 ```
-Thanks [Name] — here's the quote:
+Thanks [Name]. Here's my estimate:
 
-PROBLEM: [restate it in one line]
-FIX: [what you'll actually do]
-PRICE: R[xxx], fixed
-DELIVERY: by [day] [time]
-INCLUDED: [testing on mobile + desktop, and I'll send you a screenshot of it working]
-NOT INCLUDED: [anything you're not touching — be explicit]
+PROBLEM: [one line]
+WORK: [what you'll do]
+HOURS: about [x] at R650 per hour
+WHEN: [day]
+NOT INCLUDED: [anything you're not touching]
 
-Payment: EFT or SnapScan on completion. (50% upfront on jobs over R1,000.)
+Payment: EFT, SnapScan or cash. Jobs over R1,000 need 50% upfront.
 
-If you're happy, reply "GO" and I'll start tonight. I'll take a backup before I change anything.
+Reply "GO" if you're happy. I take a backup before changing anything.
 ```
 
-### The "no" you'll get most often
-
+### When they say no
 ```
-No problem at all — I'll leave it with you.
-
-If it breaks later, or someone asks you who fixes websites, my number's here. 👍
+No problem. If something breaks later, or someone asks you who fixes websites, my number is here 👍
 ```
-Never argue. Half of these come back within a month.
 
-### After delivery — the referral ask (this is the growth engine)
-
+### After delivery
 ```
 Glad that's sorted 👍
 
-Two small things:
-1. If you're happy with it, would you send me one line I can quote on my site? Just what was wrong and that it's fixed.
-2. If you know one other business owner with a tired website, send them my number — I'll do their first fix at R650 instead of R750.
-
-Thanks [Name] — appreciate the business.
+If you're happy, would you send me one line I can quote? And if you know another business owner who needs help, please pass on my number.
 ```
 
-### The retainer upsell (send 3 days after delivery)
-
+### Care plan offer
 ```
-Hi [Name] — one thing I should have mentioned.
+Hi [Name] — sites break quietly: certificates expire, updates fall behind, backups stop.
 
-Sites break quietly: certificates expire, plugins go stale, backups stop running. You usually find out when a customer tells you.
-
-I do a care plan for R750/month — monthly backups, updates, uptime and SSL monitoring, and an hour of small changes included. Cancel anytime.
-
-Want me to set it up? It's the same login you already gave me.
+I offer a care plan from R2,500 per month: backups, updates, monitoring and 4 hours of small changes. Cancel anytime.
 ```

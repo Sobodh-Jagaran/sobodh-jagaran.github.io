@@ -1,309 +1,162 @@
 # Instagram, LinkedIn, TikTok, X
 
-Ranked by what will actually bring you a paying client in South Africa:
-
-1. **LinkedIn** — best for agency overflow and contract work
-2. **TikTok** — slow burn, but one good video can carry a month
-3. **Instagram** — weak for B2B here; fine for local retail and salons
-4. **X** — post once, pin it, forget it
-
-Do LinkedIn properly. Do the other three in 15 minutes each and move on.
+Do LinkedIn properly. Keep the others short.
 
 ---
 
-# 1. LinkedIn (highest value)
+# 1. LinkedIn
 
-This is where developers actually get paid work. Not from recruiters — from **agencies and consultancies that are behind on a deadline.**
+## Profile
 
-## Profile changes
-
-**Headline** (220 chars max)
+**Headline**
 ```
-Full-Stack Developer & Systems Architect | 10+ yrs production systems (C#, .NET, Java, PHP, React) | After-hours website fixes for small business | Pietermaritzburg, ZA
+Software Engineer & Systems Architect | 13 years (C#, .NET, Java, PHP, React) | After-hours help for small business | Pietermaritzburg
 ```
 
-**About section**
+**About**
 ```
-I've spent 10+ years building and repairing production software — enterprise systems, e-commerce, hardware integration, financial-crime platforms. I've been paged at 2am. I know what "working" actually means.
+I've spent 13 years building and repairing software: enterprise systems, e-commerce, hardware integration and compliance platforms.
 
-Most of that work was fixing systems other people had given up on: legacy .NET, PHP spaghetti, WordPress installs nobody had touched since 2016. That's still most of what's out there, and it's what I'm good at.
-
-WHAT I DO NOW
 Alongside my main role, I take on small, well-scoped jobs in the evenings and weekends:
 
-• Emergency fixes — broken checkout, dead forms, expired SSL, WordPress cleanup. Fixed price, delivered overnight.
-• Website health audits — a written, honest report on what's wrong and what it will cost to fix.
-• Website care plans — backups, updates, monitoring, one hour of changes a month.
-• Small automations — replacing the manual spreadsheet work that eats your week.
+• Fixes: checkout, forms, logins, SSL and email
+• Automation and reporting
+• Older .NET, PHP or Access systems
+• One-page websites and care plans
 
-HOW I WORK
-Fixed price, agreed in writing before I start. If I can't fix it, you don't pay. You deal with me, not an account manager.
-
-STACK
-C# / .NET (Framework & Core) · Java · PHP / Laravel · TypeScript · Angular · React · Vue · Ionic · SQL Server · PostgreSQL · MySQL · MongoDB · Selenium · Docker · CI/CD · AWS & Azure fundamentals
-
-If you're an agency with more work than hands, or a business owner with a site that's quietly costing you money — message me. I reply evenings.
+You get an estimate before I start, and you deal with me directly.
 
 sobodh10@gmail.com · +27 81 7372 497 · https://sobodh-jagaran.github.io
 ```
 
-**Banner** — a dark image with "Fixed price. Fixed overnight." (make it in Canva in 5 minutes, same colours as your site).
+## Posts
 
-**Featured section** — pin the website link and one post.
-
-**Skills** — add all of them. LinkedIn search runs on skills.
-
-## LinkedIn posts
-
-### Post 1 — the launch post
-
+### Launch
 ```
-I'm opening up a few evening slots for small software jobs.
+I'm opening a few evening slots for small software jobs.
 
-Not a career change — I'm still a full-stack developer by day. But I've spent 10 years fixing systems other people gave up on, and it turns out there are a lot of small businesses with exactly that problem and nobody to call.
-
-So, plainly:
-
-What I fix
 → Checkout and payment failures
 → Contact forms that silently send nothing
-→ Sites that take 8 seconds on mobile
-→ Expired SSL (the "Not secure" warning that loses the sale before it starts)
-→ WordPress installs nobody has touched in years
-→ Legacy .NET and PHP that still runs the business
+→ Manual admin that should be automated
+→ Older systems that still run the business
 
-What it costs
-→ Emergency fix: R750, done overnight
-→ Full audit: R450, written report in 48h
-→ Care plan: R750/month
-→ Automations: from R950
-
-Why fixed price
-Because "it depends" is why people don't call developers. You get a number before I open an editor. If I can't fix it, you don't pay.
-
-If you know a business owner whose site is quietly costing them money — send them my way. And if you run an agency that's behind on a deadline, I have evenings free.
+R650 per hour, with an estimate before I start. One-page websites and care plans from R2,500.
 
 https://sobodh-jagaran.github.io
 
-#softwaredevelopment #freelance #southafrica #webdevelopment #smallbusiness
+#softwaredevelopment #freelance #southafrica #smallbusiness
 ```
 
-### Post 2 — the technical credibility post (this is what gets you agency work)
-
+### Technical
 ```
-The most expensive bug in small business isn't a crash.
+A contact form can say "thanks" and still send nothing.
 
-It's a contact form that silently returns 200 OK and sends nothing.
+Common causes:
+• Mail password changed and the site never updated
+• Messages sent to an address that no longer exists
+• Mail records broken, so it lands in spam
+• A plugin or script failing silently
 
-The site looks fine. The customer fills it in. They hit send. Nothing happens. They assume you ignored them and buy from a competitor.
+Submit your own form this week and check the email arrives.
 
-Nobody tells you. You just notice enquiries got quiet, and you assume marketing stopped working.
-
-Common causes include:
-• SMTP credentials rotated and nobody updated the app
-• Form handler pointed at a mail address that no longer exists
-• SPF/DKIM broken, so the mail is delivered straight to spam
-• A CAPTCHA plugin failing silently
-• A JS error swallowing the submit event
-
-Several are 20-minute fixes. Each one costs real money for every week it stays broken.
-
-Worth checking yours this week. Open the form, submit it, and confirm the email actually arrives — not just that the page says "thanks".
-
-#webdevelopment #softwareengineering #southafrica #smallbusiness
+#webdevelopment #southafrica #smallbusiness
 ```
 
-### Post 3 — the agency-overflow post (send this to agencies directly too)
-
+### Agency overflow
 ```
-To the agencies and consultancies in my network:
+To agencies and consultancies in my network:
 
-If you're carrying more work than hands this quarter, I have evening capacity for overflow.
-
-10+ years, full-stack. Comfortable being dropped into an unfamiliar codebase and shipping:
-• C# / .NET Framework and Core
+I have some evening capacity for overflow work:
+• C# / .NET
 • PHP / Laravel
 • Angular, React, Vue
 • SQL Server, PostgreSQL, MySQL
-• Selenium automation and CI/CD
 
-I'm not looking to compete with you — I'm looking for the tickets that sit in your backlog because nobody has three evenings to give them.
+R650 per hour, with an estimate per ticket. Message me if something is stuck.
 
-Fixed scope, fixed price per ticket, delivered by the next morning. No retainer, no onboarding deck, no procurement.
-
-DM me if that's useful.
-
-#freelance #softwaredevelopment #southafrica #contracting
+#freelance #softwaredevelopment #southafrica
 ```
 
-### Direct message to agencies (send 10)
-
+### Direct message to agencies
 ```
-Hi [Name] — I saw [specific thing: "your team is hiring three devs" / "you posted about the X project"].
+Hi [Name] — I saw [specific thing].
 
-I'm a full-stack developer with 10+ years in production systems (C#/.NET, PHP/Laravel, Angular/React, SQL). I'm not looking for a role — I'm offering evening overflow capacity for the tickets that sit in your backlog.
-
-Fixed price per ticket, delivered by the next morning, no retainer.
-
-If something's stuck, send it my way and I'll quote it. If not, no problem — happy to stay connected.
+I'm a developer with 13 years of experience (C#/.NET, PHP/Laravel, Angular/React, SQL) and some evening capacity for tickets waiting in your backlog. R650 per hour, estimate first.
 
 — Sobodh
-sobodh10@gmail.com · 081 7372 497 · sobodh-jagaran.github.io
+sobodh10@gmail.com · 081 7372 497
 ```
 
 ---
 
 # 2. TikTok
 
-Slow to convert, but a single "I fixed this in 40 minutes" video reaches thousands of SA business owners for free. Post 3× a week for a month before judging it.
-
-**Bio** (80 chars)
+**Bio**
 ```
-I fix broken websites overnight 🔧 R750 flat · PMB, SA
+Website & software help 🔧 PMB, SA
 ```
-**Link:** your site.
 
-## Five video scripts (15–30 seconds each, filmed on your phone)
+Film short vertical videos with subtitles. Show the problem in the first two seconds.
 
-### 1. The hook — the "Not secure" warning
-> **On screen:** phone showing a "Not secure" warning
-> **Say:** "If your website shows this, you are losing customers every single day and you don't know it. It's called an expired SSL certificate. It's a 15-minute fix. Message me before you lose another sale."
-> **Caption:** `Check your site right now 🔒 #smallbusiness #southafrica #webdesign`
-
-### 2. The expensive bug
-> **On screen:** a contact form, then an empty inbox
-> **Say:** "This form has been broken for three months. The customer fills it in, hits send, and nothing happens. They think you ignored them. You think marketing stopped working. It was a mail setting. Twenty minutes."
-> **Caption:** `The most expensive bug is the quiet one #webdev #smallbusinesssa`
-
-### 3. Before / after
-> **On screen:** split screen, 8-second load vs 1.2-second load
-> **Say:** "Same site. Same content. One night's work. Every extra second pushes more visitors away."
-> **Caption:** `Speed = money. R750 flat. #webperformance #southafrica`
-
-### 4. The anti-agency rant (performative, works well)
-> **Say:** "You don't need an agency. You need one person who answers his phone. R750, fixed price, done by morning. That's it. That's the business."
-> **Caption:** `No account managers here 🙃 #freelancer #southafrica`
-
-### 5. The tutorial (builds trust, brings DMs)
-> **On screen:** screen recording of checking SSL / checking a form
-> **Say:** "Here's how to check if your own website is silently broken. Open it on your phone. Look for the padlock. Then submit your own contact form and check the email actually arrives. Two minutes. Most people never do it."
-> **Caption:** `Do this today. Free. #smallbusinesstips #southafrica`
-
-**Rules:** vertical video, subtitles on (most people watch muted), first 2 seconds must show the problem, and put the price on screen. Never post a video without your number in the caption.
+| Video | Show | Say |
+|---|---|---|
+| Not secure | A phone showing the warning | "If your site shows this, visitors are being warned away. Check yours today." |
+| Silent form | A contact form, then an empty inbox | "Send yourself a test message. If it doesn't arrive, your customers' messages don't either." |
+| Self-check | Screen recording of both checks | "Two minutes: look for the padlock, then test your contact form." |
+| Before and after | A real job of yours, only | "Here is what was wrong and what I changed." |
 
 ---
 
 # 3. Instagram
 
-Weakest for B2B in SA. Do the profile properly, post when you have a real before/after, and don't invest more than that.
-
-**Username:** `sobodh.dev` (fall back to `sobodh.websitefixes`)
-
-**Name field** (searchable — put the service in it, not just your name)
+**Name field**
 ```
-Sobodh | Website Fixes
+Sobodh | Website & Software Help
 ```
 
 **Bio**
 ```
-Broken site? Fixed overnight 🔧
-R750 flat · fixed price, agreed first
-C# · .NET · Java · PHP · React
+Website fixes, software & automation 🔧
+Estimate before I start
 📍 Pietermaritzburg · remote across SA
 👇 Prices & WhatsApp
 ```
-**Link:** `https://sobodh-jagaran.github.io`
 
-**Highlights:** `Prices` · `Before/After` · `Reviews` · `FAQ`
-
-## Captions
-
-**1. Launch**
+**Captions**
 ```
-Opening a few evening slots for small website jobs.
+Opening a few evening slots for small jobs: broken checkout, dead contact form, expired SSL, manual admin.
 
-Broken checkout. Dead contact form. Eight-second load time. Expired SSL warning that scares every customer away.
+R650 per hour, estimate first. Link in bio.
 
-I fix all of it. R750 flat, fixed price agreed before I start, done by the next morning.
-
-10 years writing and repairing production software. Not an agency — one developer who answers his own messages.
-
-If I can't fix it, you don't pay.
-
-Link in bio. WhatsApp 081 7372 497.
-
-#southafrica #smallbusiness #webdesign #webdevelopment #pietermaritzburg #kzn #freelancer #websitedeveloper #sasmallbusiness #digitalmarketing
+#southafrica #smallbusiness #pietermaritzburg #kzn #webdevelopment
 ```
-
-**2. Free tip**
 ```
-Free check — 30 seconds, saves you customers.
-
-Open your site on your phone. Look at the address bar.
+Free 30-second check: open your site on your phone.
 
 🔒 = fine
-"Not secure" = you're losing sales before anyone reads your page
+"Not secure" = visitors are being warned away
 
-Most owners don't know, because it looks fine on a laptop.
-
-Go check. Then go fix it.
-
-#websitetips #smallbusinesstips #southafrica #webdesign #seo
+#websitetips #smallbusinesstips #southafrica
 ```
-
-**3. Before/after**
-```
-Same site. One night's work.
-
-8.4s load time → 1.2s.
-Mobile score 31 → 94.
-
-Every extra second pushes visitors away. On a site with steady traffic, that is real money — measure yours before and after.
-
-#webperformance #beforeandafter #webdesign #southafrica
-```
-
-**4. Proof**
-```
-Client's checkout had been failing for three days.
-
-Every order lost. They found out when a customer phoned to complain.
-
-Found it in 40 minutes. Live again by midnight.
-
-If your site is quietly costing you money, you won't notice until month-end.
-
-#webdevelopment #smallbusiness #southafrica
-```
-
-**Hashtag rule:** 8–12 tags. Mix one broad (`#webdesign`), several local (`#pietermaritzburg`, `#kzn`, `#southafrica`), several specific (`#sasmallbusiness`, `#websiterepair`). Don't use 30.
 
 ---
 
-# 4. X / Twitter
-
-One post. Pin it. Done.
+# 4. X
 
 ```
-I fix broken websites overnight.
+Website fixes, business software and automation.
 
-Checkout failing · forms sending nothing · 8-second loads · expired SSL · WordPress mess
-
-R750 flat. Fixed price agreed before I start. If I can't fix it, you don't pay.
-
-10 yrs production systems. PMB, SA — remote anywhere.
+R650 per hour, estimate before I start. 13 years of experience. PMB, SA and remote.
 
 sobodh-jagaran.github.io
 ```
 
 ---
 
-# The order to do these in
+# Order to do these in
 
-| Priority | Platform | Time | Why |
-|---|---|---|---|
-| 1 | LinkedIn profile + post | 30 min | Real money: agencies, contract work |
-| 2 | LinkedIn DMs to 10 agencies | 15 min | Highest-value single action on this page |
-| 3 | Instagram profile + 1 post | 15 min | Cheap, keeps the brand consistent |
-| 4 | TikTok bio + 1 video | 20 min | Compounding, not immediate |
-| 5 | X post | 2 min | Trivial cost |
+1. LinkedIn profile and launch post
+2. LinkedIn messages to 10 agencies
+3. Instagram profile and one post
+4. TikTok bio and one video
+5. X post
