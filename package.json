@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Professional portfolio with integrated CMS using Vite and Firebase",
+  "description": "Services and portfolio site built with Vite",
   "author": "Sobodh Jagaran",
   "scripts": {
     "dev": "vite",
@@ -11,9 +11,6 @@
     "check": "node scripts/check-prices.mjs",
     "publish": "node scripts/publish.mjs",
     "preview": "vite preview"
-  },
-  "dependencies": {
-    "firebase": "^11.0.0"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.18",

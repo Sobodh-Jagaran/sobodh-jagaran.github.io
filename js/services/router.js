@@ -25,14 +25,6 @@ export const ROUTE_META = {
     path: '/about',
     title: `About ${site.name} | Systems Architect & Software Engineer`,
   },
-  admin: {
-    path: '/admin',
-    title: `Admin | ${site.name}`,
-  },
-  login: {
-    path: '/admin/login',
-    title: `Admin Login | ${site.name}`,
-  },
 };
 
 /** Strip the configured base from a pathname before matching a route. */
@@ -60,36 +52,12 @@ export const withBase = (path = '/') => {
 export const getRoute = () => {
   const path = stripBase().toLowerCase().replace(/\/+$/, '') || '/';
 
-  if (path === '/admin/login') return 'login';
-  if (path === '/admin' || path.startsWith('/admin/')) return 'admin';
   if (path === '/services') return 'services';
   if (path === '/about') return 'about';
   return 'landing';
 };
 
 export const routeTitle = (route) => ROUTE_META[route]?.title || site.title;
-
-/**
- * Keep the old admin guard working. It runs after Firebase auth resolves and
- * rewrites the URL when a signed-out user hits /admin, or a signed-in user
- * hits /admin/login.
- */
-export const handleRouting = (currentUser) => {
-  const route = getRoute();
-  if (currentUser === undefined) return route;
-  if (currentUser === null) {
-    if (route === 'admin') {
-      window.history.replaceState({}, '', withBase('/admin/login'));
-      return 'login';
-    }
-    return route;
-  }
-  if (route === 'login') {
-    window.history.replaceState({}, '', withBase('/admin'));
-    return 'admin';
-  }
-  return route;
-};
 
 export const navigateTo = (path, { replace = false } = {}) => {
   const target = withBase(path);

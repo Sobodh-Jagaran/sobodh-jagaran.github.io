@@ -35,44 +35,6 @@ const renderError = (message) => {
   ]));
 };
 
-/**
- * Admin is the only route allowed to touch Firebase. Loading its modules with
- * dynamic import keeps firebase/auth and the CMS editor out of the public
- * bundle — and out of the customer's network tab.
- */
-const renderAdminRoute = async (route, root) => {
-  const { initializeFirebaseAndAuth, loadResume, loadConfig } = await import('./services/data.js');
-  const { auth } = await initializeFirebaseAndAuth();
-
-  if (route === 'login') {
-    const { renderLoginView } = await import('./components/login.js');
-    renderLoginView(root);
-    return;
-  }
-
-  const { onAuthStateChanged } = await import('firebase/auth');
-  const user = await new Promise((resolve) => {
-    const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
-      unsubscribe();
-      resolve(currentUser);
-    });
-  });
-
-  // A slow auth response must not paint into a view the user already left.
-  if (getRoute() !== 'admin') return;
-  if (!user) {
-    navigateTo('/admin/login', { replace: true });
-    return;
-  }
-
-  const [{ initAdmin }, [resume, config]] = await Promise.all([
-    import('./components/admin.js'),
-    Promise.all([loadResume(), loadConfig()]),
-  ]);
-  if (getRoute() !== 'admin') return;
-  initAdmin(root, { resume, config });
-};
-
 const renderApp = async () => {
   const sequence = ++renderSequence;
   const root = viewRoot();
@@ -85,13 +47,9 @@ const renderApp = async () => {
   root.className = '';
 
   try {
-    if (route === 'admin' || route === 'login') {
-      await renderAdminRoute(route, root);
-    } else {
-      const nodes = publicViews[route]();
-      if (sequence !== renderSequence) return;
-      nodes.forEach((node) => root.appendChild(node));
-    }
+    const nodes = publicViews[route]();
+    if (sequence !== renderSequence) return;
+    nodes.forEach((node) => root.appendChild(node));
   } catch (error) {
     console.error('[app] route render failed:', error);
     renderError('The page could not be loaded. The site header and contact links still work.');
