@@ -299,7 +299,6 @@ body:has(.profile) .brand{visibility:hidden}
 @media(min-width:900px){.about-caps .about-card{grid-template-columns:auto 210px minmax(0,1fr)}.about-caps .about-card>div{grid-column:auto}}
 .about-band{padding:32px 0;border-bottom:1px solid var(--line)}
 .about-band:nth-of-type(odd){background:#030712}
-.about-single{max-width:960px}
 .about-block{margin:0}
 .about-block>h2{text-align:center;font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:20px}
 .about-intro .about-lead:last-of-type{margin-bottom:18px}
@@ -319,3 +318,5 @@ body:has(.profile) .brand{visibility:hidden}
 .about-intro .about-lead:last-of-type{margin-bottom:22px}
 .about-pic{display:block;width:180px;height:180px;margin:0 auto 22px;border-radius:50%;border:4px solid var(--blue);object-fit:cover}
 @media(min-width:760px){.about-intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:center}.about-pic{width:220px;height:220px;margin:0}}
+.section-head h1{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15;letter-spacing:-.01em}
+main h2,.section-head h1{text-transform:uppercase}

@@ -1,7 +1,7 @@
 import site from '../../content/site.json';
 import resume from '../../content/resume.json';
 import { el, icon } from '../utils/dom.js';
-import { waLink } from './shared.js';
+import { closingCta } from './shared.js';
 
 /** Split **bold** markers into strong nodes without using innerHTML. */
 const richText = (text) =>
@@ -78,26 +78,11 @@ const experienceBlock = () =>
 
 const band = (block) =>
   el('section', { class: 'about-band' }, [
-    el('div', { class: 'wrap about-single' }, [block]),
-  ]);
-
-const closingCta = () =>
-  el('section', { id: 'contact' }, [
-    el('div', { class: 'wrap' }, [
-      el('div', { class: 'contact-card' }, [
-        el('h2', {}, 'Let’s work together.'),
-        el('p', {}, resume.footer.message),
-        el('div', { class: 'contact-actions' }, [
-          el('a', {
-            class: 'btn btn-primary',
-            href: waLink(site, site.messages.contact),
-          }, resume.footer.contactButton.text),
-        ]),
-      ]),
-    ]),
+    el('div', { class: 'wrap' }, [block]),
   ]);
 
 export const renderAbout = () => [
+  el('h1', { class: 'sr-only' }, `About ${site.name}`),
   ...[summaryBlock, skillsBlock, experienceBlock].map((block) => band(block())),
-  closingCta(),
+  closingCta(site),
 ];

@@ -1,4 +1,5 @@
 import services from '../../content/services.json';
+import resume from '../../content/resume.json';
 import { el, icon } from '../utils/dom.js';
 
 export const waLink = (site, message) =>
@@ -7,10 +8,10 @@ export const waLink = (site, message) =>
 export const emailLink = (site) =>
   `mailto:${site.email}?subject=${encodeURIComponent(site.messages.emailSubject)}`;
 
-export const sectionHead = (kicker, title, text) =>
+export const sectionHead = (kicker, title, text, heading = 'h2') =>
   el('div', { class: 'section-head' }, [
     el('div', { class: 'kicker' }, kicker),
-    el('h2', {}, title),
+    el(heading, {}, title),
     text ? el('p', {}, text) : null,
   ]);
 
@@ -25,7 +26,7 @@ export const processSection = () =>
     style: { background: 'linear-gradient(180deg,transparent,rgba(59,130,246,.045),transparent)' },
   }, [
     el('div', { class: 'wrap' }, [
-      sectionHead('How it works', 'Three simple steps.'),
+      sectionHead('How it works', 'Three simple steps'),
       el('div', { class: 'steps' }, [
         el('div', { class: 'step' }, [
           el('div', { class: 'num' }, '1'),
@@ -170,3 +171,19 @@ export const offerCard = (site, offer) => {
 
 export const offerGrid = (site, offers) =>
   el('div', { class: 'grid' }, offers.map((offer) => offerCard(site, offer)));
+
+export const closingCta = (site) =>
+  el('section', { id: 'contact' }, [
+    el('div', { class: 'wrap' }, [
+      el('div', { class: 'contact-card' }, [
+        el('h2', {}, 'Let’s work together'),
+        el('p', {}, resume.footer.message),
+        el('div', { class: 'contact-actions' }, [
+          el('a', {
+            class: 'btn btn-primary',
+            href: waLink(site, site.messages.contact),
+          }, resume.footer.contactButton.text),
+        ]),
+      ]),
+    ]),
+  ]);
