@@ -54,6 +54,46 @@
       "gains": ["Fewer quotes for people who were never going to buy", "Customers get a figure at any hour", "Every price worked out the same way"],
       "cta": "I need a calculator",
       "message": "Hi Sobodh, I tried your quote calculator demo. I need one for: "
+    },
+    {
+      "id": "analytics",
+      "tab": "Analytics",
+      "icon": "layout-dashboard",
+      "title": "Analytics dashboard",
+      "text": "Helps you decide where to put your effort, by showing revenue, orders, categories and sales channels on one screen.",
+      "gains": ["The whole business on one screen", "Compare branches and periods", "Problems show up early"],
+      "cta": "I need a dashboard",
+      "message": "Hi Sobodh, I tried your analytics dashboard demo. I need to see: "
+    },
+    {
+      "id": "report",
+      "tab": "Reports",
+      "icon": "table",
+      "title": "Report builder",
+      "text": "Helps you answer your own questions, by choosing the columns, filters and grouping yourself.",
+      "gains": ["Reports without waiting for someone", "Opens in Excel", "Same figures every time"],
+      "cta": "I need my own reports",
+      "message": "Hi Sobodh, I tried your report builder demo. I need reports on: "
+    },
+    {
+      "id": "profit",
+      "tab": "Profit",
+      "icon": "percent",
+      "title": "Profit calculator",
+      "text": "Helps you decide what to charge, by showing your margin and how many sales cover your costs.",
+      "gains": ["Know your break-even point", "Test a price before you change it", "See losses before they happen"],
+      "cta": "I need a calculator like this",
+      "message": "Hi Sobodh, I tried your profit calculator demo. I need to work out: "
+    },
+    {
+      "id": "connect",
+      "tab": "Game",
+      "icon": "puzzle",
+      "badge": "Just for fun",
+      "title": "Connect the systems",
+      "text": "Turn the pieces until the website, database and device are talking to each other.",
+      "cta": "Connect my systems",
+      "message": "Hi Sobodh, I played your connect game. I need these systems connected: "
     }
   ],
   "booking": {
@@ -126,5 +166,49 @@
       { "name": "Bedroom", "area": 30, "coats": 1, "ceiling": false },
       { "name": "Kitchen", "area": 22, "coats": 2, "ceiling": false }
     ]
-  }
+  },
+  "analytics": {
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "categories": ["Drinks", "Bakery", "Meals", "Gifts"],
+    "channels": ["In store", "Online", "Phone"],
+    "branches": [
+      {
+        "name": "North",
+        "revenue": [41000, 39500, 43800, 45200, 44100, 46900, 48300, 47200, 50100, 52400, 55800, 63900],
+        "orders": [520, 505, 548, 561, 550, 577, 590, 582, 604, 628, 660, 741],
+        "returning": [190, 188, 205, 214, 210, 228, 236, 233, 248, 260, 271, 305],
+        "mix": [38, 27, 29, 6],
+        "channels": [68, 22, 10]
+      },
+      {
+        "name": "South",
+        "revenue": [33500, 34200, 35800, 34900, 33100, 32400, 31800, 33000, 32200, 31500, 33900, 40200],
+        "orders": [431, 440, 455, 447, 428, 419, 410, 424, 416, 408, 437, 512],
+        "returning": [150, 152, 158, 151, 140, 135, 131, 136, 130, 126, 138, 171],
+        "mix": [44, 31, 21, 4],
+        "channels": [81, 9, 10]
+      }
+    ]
+  },
+  "report": {
+    "records": [
+      ["01 Dec", "North", "Coffee", 42, 1176],
+      ["01 Dec", "South", "Muffins", 30, 660],
+      ["02 Dec", "North", "Sandwiches", 18, 990],
+      ["02 Dec", "South", "Coffee", 35, 980],
+      ["03 Dec", "North", "Juice", 12, 240],
+      ["03 Dec", "South", "Sandwiches", 11, 605],
+      ["04 Dec", "North", "Coffee", 51, 1428],
+      ["04 Dec", "South", "Juice", 9, 180],
+      ["05 Dec", "North", "Muffins", 44, 968],
+      ["05 Dec", "South", "Coffee", 39, 1092],
+      ["06 Dec", "North", "Sandwiches", 27, 1485],
+      ["06 Dec", "South", "Muffins", 21, 462],
+      ["07 Dec", "North", "Coffee", 58, 1624],
+      ["07 Dec", "South", "Sandwiches", 14, 770],
+      ["08 Dec", "North", "Juice", 16, 320],
+      ["08 Dec", "South", "Coffee", 33, 924]
+    ]
+  },
+  "profit": {"cost": 28, "price": 45, "units": 400, "fixed": 5000, "step": 5}
 }

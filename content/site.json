@@ -22,18 +22,18 @@
   "availability": "Evenings & weekends",
   "serviceArea": "Remote across South Africa",
 
-  "title": "Website Fixes & Software Help | Sobodh Jagaran — Pietermaritzburg",
-  "description": "Website fixes, business software and automation from a developer with 13 years’ experience. Pietermaritzburg and remote across South Africa.",
-  "keywords": "web developer Pietermaritzburg, website repair South Africa, fix WordPress, C# developer, .NET developer, freelance developer KZN, website maintenance, small business website, software developer Pietermaritzburg",
+  "title": "Software Architecture & Engineering | Sobodh Jagaran — Pietermaritzburg",
+  "description": "Don’t just write code. Architect reliability. Software architecture and engineering for web, databases and connected hardware. Pietermaritzburg and remote.",
+  "keywords": "software architect Pietermaritzburg, software engineer South Africa, software developer Pietermaritzburg, systems integration, business software, C# developer, .NET developer, database design, web development KZN",
 
   "pages": {
     "services": {
       "title": "Services & Prices | Sobodh Jagaran",
-      "description": "Website fixes, automation, reports, older systems, one-page websites and care plans. See the prices. You get an estimate before I start."
+      "description": "Automation, reporting, older systems, websites, care plans and urgent fixes. See the prices. You get an estimate before I start."
     },
     "work": {
       "title": "Concept Demos | Sobodh Jagaran",
-      "description": "Try five concept demos: bookings, sales reports, invoices, stock tracking and a quote calculator. Sample data only."
+      "description": "Try concept demos: bookings, dashboards, reports, invoices, stock, quotes and profit. Sample data only."
     },
     "about": {
       "title": "About Sobodh Jagaran | Systems Architect & Software Engineer",
@@ -42,10 +42,10 @@
   },
 
   "messages": {
-    "header": "Hi Sobodh, I need help with my website.",
-    "hero": "Hi Sobodh, something is broken on my site. Can you quote me?",
-    "contact": "Hi Sobodh, I found your site. Here's my problem: ",
-    "emailSubject": "Website help enquiry"
+    "header": "Hi Sobodh, I’d like to discuss a software project.",
+    "hero": "Hi Sobodh, I’d like to discuss a software project.",
+    "contact": "Hi Sobodh, I found your site. Here's what I need: ",
+    "emailSubject": "Software project enquiry"
   },
 
   "hours": [

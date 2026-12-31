@@ -3,42 +3,13 @@
  */
 import site from '../../content/site.json';
 import work from '../../content/work.json';
-import { clear, el, icon, refreshIcons } from '../utils/dom.js';
+import { el, icon } from '../utils/dom.js';
+import { analytics } from './demos/analytics.js';
+import { connect } from './demos/connect.js';
+import { button, count, decisions, line, numberInput, printSlip, rand, redraw } from './demos/kit.js';
+import { profit } from './demos/profit.js';
+import { report } from './demos/report.js';
 import { closingCta, sectionHead, waLink } from './shared.js';
-
-const rand = (value) => `R${value.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-
-const button = (label, onclick, className = 'demo-pick', iconName = '') =>
-  el('button', { type: 'button', class: className, onclick }, iconName ? [icon(iconName), label] : label);
-
-const line = (label, value, className = 'demo-line') =>
-  el('div', { class: className }, [el('span', {}, label), el('strong', {}, value)]);
-
-const decisions = (rows) =>
-  el('div', { class: 'demo-decision', role: 'status' }, [
-    el('span', {}, work.decisionsTitle),
-    el('ul', {}, rows.map(([output, action]) =>
-      el('li', {}, [el('em', {}, output), el('strong', {}, action)])
-    )),
-  ]);
-
-const redraw = (node, children) => {
-  clear(node);
-  children.forEach((child) => node.appendChild(child));
-  refreshIcons();
-};
-
-const printSlip = (slip, mark) => {
-  document.getElementById('print-slip')?.remove();
-  const sheet = el('div', { id: 'print-slip' }, [
-    el('p', { class: 'slip-mark' }, mark),
-    slip.cloneNode(true),
-    el('p', {}, new Date().toLocaleDateString('en-ZA', { day: 'numeric', month: 'long', year: 'numeric' })),
-  ]);
-  document.body.appendChild(sheet);
-  window.addEventListener('afterprint', () => sheet.remove(), { once: true });
-  window.print();
-};
 
 const booking = () => {
   const { times, span, calendar } = work.booking;
@@ -323,11 +294,6 @@ const invoice = () => {
   return panel;
 };
 
-const numberInput = (value, label, min = '0') =>
-  el('input', { type: 'number', min, max: '10000', value: String(value), inputmode: 'numeric', 'aria-label': label });
-
-const count = (control) => Math.min(Math.max(Math.floor(Number(control.value)) || 0, 0), 10000);
-
 const stock = () => {
   const { maxItems } = work.stock;
   let items = work.stock.items.map((item) => ({ ...item }));
@@ -560,21 +526,21 @@ const quote = () => {
   ]);
 };
 
-const panels = { booking, dashboard, invoice, stock, quote };
+const panels = { booking, dashboard, invoice, stock, quote, analytics, report, profit, connect };
 
 export const renderWork = () => {
   const sections = work.demos.map((demo) =>
     el('section', { class: 'demo-band', id: demo.id }, [
       el('div', { class: 'demo' }, [
         el('div', { class: 'demo-about' }, [
-          el('span', { class: 'demo-badge' }, work.badge),
+          el('span', { class: 'demo-badge' }, demo.badge || work.badge),
           el('h2', {}, demo.title),
           el('p', {}, demo.text),
         ]),
         panels[demo.id](),
         el('div', { class: 'demo-about demo-after' }, [
-          el('h3', {}, work.gainsTitle),
-          el('ul', {}, demo.gains.map((gain) => el('li', {}, [icon('check'), gain]))),
+          demo.gains ? el('h3', {}, work.gainsTitle) : null,
+          demo.gains ? el('ul', {}, demo.gains.map((gain) => el('li', {}, [icon('check'), gain]))) : null,
           el('a', { class: 'btn btn-ghost btn-sm', href: waLink(site, demo.message) }, demo.cta),
         ]),
       ]),

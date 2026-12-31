@@ -15,7 +15,7 @@ Sobodh Jagaran — Website & Software Help
 
 **Description** (max 256 characters)
 ```
-Website fixes, business software and automation. 13 years of experience. R650 per hour, one-page websites from R2,500. You get an estimate before I start. Pietermaritzburg & remote across SA.
+Software architecture and engineering for web, databases and connected hardware. 13 years of experience. R650 per hour, one-page websites from R2,500. You get an estimate before I start. Pietermaritzburg & remote across SA.
 ```
 
 **Address:** `Pietermaritzburg, KwaZulu-Natal` (service area only)

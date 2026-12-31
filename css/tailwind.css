@@ -438,3 +438,59 @@ button.demo-bar{font-size:.8rem;text-align:left;min-height:32px;padding:4px 6px}
 .demo-about h2{margin-top:10px}
 .demo-about p{margin-bottom:0}
 .demo-after ul{margin-bottom:14px}
+.try-demo{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:.85rem;font-weight:700;color:var(--blue-light)}
+.try-demo svg,.card .try-demo svg{width:14px;height:14px;flex:none}
+.card .try-demo{align-self:center}
+.ability{position:relative}
+.ability:has(.try-card){transition:transform .15s,border-color .15s}
+.ability:has(.try-card):hover{transform:translateY(-3px);border-color:var(--blue-light)}
+.try-card::after{content:"";position:absolute;inset:0}
+.try-card{grid-column:1/-1;justify-self:start}
+.demo-band{scroll-margin-top:90px}
+.demo-panel h3{font-size:.85rem}
+.demo-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.demo-tile{display:grid;gap:2px;align-content:start;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px}
+.demo-tile span{font-size:.7rem;color:var(--muted)}
+.demo-tile strong{font-size:1.15rem;line-height:1.3;overflow-wrap:anywhere}
+.demo-tile em{font-style:normal;font-size:.7rem;color:var(--muted)}
+.demo-tile em.up{color:var(--green)}
+.demo-tile .down,.demo-tile em.down{color:#f87171}
+.demo-plot{position:relative;height:130px}
+.demo-plot svg{width:100%;height:100%;overflow:visible}
+.demo-grid{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}
+.demo-line-mark{fill:none;stroke:#338ced;stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.demo-area-fill{fill:#338ced;opacity:.12}
+.demo-marker{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#338ced;box-shadow:0 0 0 2px var(--surface);pointer-events:none}
+.demo-hits{position:absolute;inset:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.demo-hits button{background:none;border:0;cursor:crosshair}
+.demo-axis{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);text-align:center;font-size:.66rem;color:var(--muted)}
+.demo-hbar{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:10px;align-items:center;font-size:.8rem}
+.demo-hbar i{display:block;height:12px;background:#338ced;border-radius:0 var(--radius) var(--radius) 0}
+.demo-hbar em{font-style:normal;color:var(--muted)}
+.demo-split{display:flex;gap:2px;height:16px}
+.demo-split i{flex-basis:0;border-radius:2px}
+.demo-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.78rem}
+.demo-legend span{display:flex;align-items:center;gap:6px}
+.demo-legend i{width:10px;height:10px;border-radius:2px}
+.series-1{background:#338ced}
+.series-2{background:#e76624}
+.series-3{background:#00a888}
+.demo-table-view summary{cursor:pointer;font-size:.8rem;color:var(--muted);padding:6px 0}
+.demo-fields.demo-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.demo-fields.demo-three{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.demo-fields .field select{height:36px;padding:4px 8px;font-size:.85rem}
+.demo-fields .field{align-content:end}
+.demo-scroll{overflow:auto;max-height:260px;border:1px solid var(--line);border-radius:var(--radius)}
+.demo-table{width:100%;border-collapse:collapse;font-size:.8rem}
+.demo-table th,.demo-table td{padding:6px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.demo-table th{position:sticky;top:0;background:var(--surface-2)}
+#print-slip .demo-table th{position:static;background:none}
+.demo-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;width:100%;max-width:340px;margin:0 auto}
+.demo-piece{position:relative;aspect-ratio:1;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);cursor:pointer;padding:0}
+.demo-piece:disabled{cursor:default}
+.demo-piece>svg{position:absolute;inset:0;width:100%;height:100%}
+.demo-piece>svg path{stroke:#4b5563;stroke-width:12;stroke-linecap:round;fill:none}
+.demo-piece.lit>svg path{stroke:#338ced;stroke-width:18}
+.demo-piece span{position:absolute;inset:22%;display:grid;place-items:center;background:var(--surface-2);border:2px solid var(--line-strong);border-radius:50%}
+.demo-piece span svg{position:static;width:60%;height:60%}
+@media(max-width:420px){.demo-tab{font-size:.62rem}}

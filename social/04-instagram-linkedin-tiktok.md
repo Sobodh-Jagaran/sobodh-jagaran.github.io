@@ -116,7 +116,7 @@ Sobodh | Website & Software Help
 
 **Bio**
 ```
-Website fixes, software & automation 🔧
+Software architecture & engineering 🔧
 Estimate before I start
 📍 Pietermaritzburg · remote across SA
 👇 Prices & WhatsApp
@@ -144,7 +144,7 @@ Free 30-second check: open your site on your phone.
 # 4. X
 
 ```
-Website fixes, business software and automation.
+Software architecture and engineering for web, databases and connected hardware.
 
 R650 per hour, estimate before I start. 13 years of experience. PMB, SA and remote.
 

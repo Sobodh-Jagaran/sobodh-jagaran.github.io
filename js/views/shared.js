@@ -1,6 +1,6 @@
 import services from '../../content/services.json';
 import resume from '../../content/resume.json';
-import { el, icon } from '../utils/dom.js';
+import { el, icon, link } from '../utils/dom.js';
 
 export const waLink = (site, message) =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
@@ -79,6 +79,9 @@ export const faqSection = () =>
     ]),
   ]);
 
+const tryDemo = (demo, className) =>
+  demo ? link(`/work#${demo}`, [icon('play'), 'Try the demo'], { class: className }) : null;
+
 export const abilityGrid = (categories) =>
   el('div', { class: 'ability-grid' }, categories.map((category) =>
     el('div', { class: 'ability' }, [
@@ -86,6 +89,7 @@ export const abilityGrid = (categories) =>
       el('h3', {}, category.title),
       el('p', {}, category.text),
       el('p', { class: 'ability-examples' }, `For example: ${category.examples}.`),
+      tryDemo(category.demo, 'try-demo try-card'),
     ])
   ));
 
@@ -166,6 +170,7 @@ export const offerCard = (site, offer) => {
       class: `btn ${buttonClass} btn-block`,
       href: waLink(site, offer.cta.message),
     }, offer.cta.label),
+    tryDemo(offer.demo, 'try-demo'),
   ]);
 };
 

@@ -16,7 +16,7 @@ Go to **facebook.com/pages/create** → "Business or brand".
 
 **Short description** (255 characters)
 ```
-Website fixes, business software and automation for small businesses. 13 years of experience. You get an estimate before I start. Pietermaritzburg & remote across SA.
+Software architecture and engineering for web, databases and connected hardware. 13 years of experience. You get an estimate before I start. Pietermaritzburg & remote across SA.
 ```
 
 **Detailed description**
@@ -116,7 +116,7 @@ https://sobodh-jagaran.github.io
 
 | Field | Value |
 |---|---|
-| **Title** | `Website Fixes & Software Help` |
+| **Title** | `Software Architecture & Engineering` |
 | **Price** | `650` (per hour) |
 | **Category** | Services |
 | **Location** | Pietermaritzburg |

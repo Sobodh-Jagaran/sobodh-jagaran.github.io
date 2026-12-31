@@ -8,7 +8,7 @@
 
 | Field | Value |
 |---|---|
-| **Ad title** (50 characters) | `Website Fixes & Software Help — PMB` |
+| **Ad title** (50 characters) | `Software Architecture & Engineering — PMB` |
 | **Price** | `650` (per hour) |
 | **Location** | Pietermaritzburg, KwaZulu-Natal |
 | **Ad type** | Offer |

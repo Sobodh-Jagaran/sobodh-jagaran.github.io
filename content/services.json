@@ -4,6 +4,7 @@
     {
       "icon": "monitor-smartphone",
       "title": "Web & apps",
+      "demo": "booking",
       "text": "Websites, desktop programs and mobile apps built around the way you work.",
       "examples": "Online shops, booking sites, internal tools, staff apps"
     },
@@ -16,6 +17,7 @@
     {
       "icon": "database",
       "title": "Data & reports",
+      "demo": "dashboard",
       "text": "Messy records cleaned up into reports you can trust.",
       "examples": "Sales reports, dashboards, imports, data clean-up"
     },
@@ -34,6 +36,7 @@
     {
       "icon": "bot",
       "title": "Automation",
+      "demo": "invoice",
       "text": "Routine admin, testing and updates done the same way every time.",
       "examples": "Scheduled jobs, file processing, automated tests, safe updates"
     }
@@ -98,6 +101,7 @@
     {
       "id": "automation",
       "title": "Small Automation",
+      "demo": "invoice",
       "price": "R650",
       "priceValue": 650,
       "unit": "per hour",
@@ -117,6 +121,7 @@
     {
       "id": "data-reporting",
       "title": "Data & Reporting",
+      "demo": "dashboard",
       "price": "R650",
       "priceValue": 650,
       "unit": "per hour",
