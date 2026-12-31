@@ -1,12 +1,13 @@
 import { defineConfig } from 'vite';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { copyFileSync, existsSync, rmSync } from 'node:fs';
+import { copyFileSync, existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import {
   GENERATED_BANNER,
   applyTokens,
   buildJsonLd,
   loadContent,
+  pageHtml,
   rawTokens,
 } from './scripts/lib/content.mjs';
 
@@ -100,6 +101,12 @@ export default defineConfig({
         // GitHub Pages has no rewrite rules. A refresh on /services or /about
         // must land on the shell, not a dead 404. This copy makes that work.
         copyFileSync(distIndex, resolve(distDir, '404.html'));
+
+        const { site } = loadContent();
+        const shell = readFileSync(distIndex, 'utf8');
+        Object.keys(site.pages).forEach((route) => {
+          writeFileSync(resolve(distDir, `${route}.html`), pageHtml(shell, site, route));
+        });
       },
     },
   ],

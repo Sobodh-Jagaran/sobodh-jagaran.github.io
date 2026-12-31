@@ -26,6 +26,17 @@
   "description": "Website fixes, business software and automation from a developer with 13 years’ experience. Pietermaritzburg and remote across South Africa.",
   "keywords": "web developer Pietermaritzburg, website repair South Africa, fix WordPress, C# developer, .NET developer, freelance developer KZN, website maintenance, small business website, software developer Pietermaritzburg",
 
+  "pages": {
+    "services": {
+      "title": "Services & Prices | Sobodh Jagaran",
+      "description": "Website fixes, automation, reports, older systems, one-page websites and care plans. See the prices. You get an estimate before I start."
+    },
+    "about": {
+      "title": "About Sobodh Jagaran | Systems Architect & Software Engineer",
+      "description": "13 years building web, desktop and mobile software and connecting it to hardware and other systems. Based in Pietermaritzburg."
+    }
+  },
+
   "messages": {
     "header": "Hi Sobodh, I need help with my website.",
     "hero": "Hi Sobodh, something is broken on my site. Can you quote me?",

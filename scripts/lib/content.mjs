@@ -109,3 +109,22 @@ export function buildJsonLd(site, offers) {
 
   return `<script type="application/ld+json">\n${JSON.stringify(data, null, 2)}\n</script>`;
 }
+
+export function pageHtml(shell, site, route) {
+  const page = site.pages[route];
+  const title = esc(page.title);
+  const description = esc(page.description);
+  const url = esc(new URL(route, site.url).href);
+  const swaps = [
+    [/<title>[^<]*<\/title>/, `<title>${title}</title>`],
+    [/(<meta name="description" content=")[^"]*/, `$1${description}`],
+    [/(<link rel="canonical" href=")[^"]*/, `$1${url}`],
+    [/(<meta property="og:title" content=")[^"]*/, `$1${title}`],
+    [/(<meta property="og:description" content=")[^"]*/, `$1${description}`],
+    [/(<meta property="og:url" content=")[^"]*/, `$1${url}`],
+  ];
+  return swaps.reduce((html, [pattern, value]) => {
+    if (!pattern.test(html)) throw new Error(`Shell is missing ${pattern}`);
+    return html.replace(pattern, value);
+  }, shell);
+}

@@ -19,11 +19,11 @@ export const ROUTE_META = {
   },
   services: {
     path: '/services',
-    title: `Services & Prices | ${site.name}`,
+    title: site.pages.services.title,
   },
   about: {
     path: '/about',
-    title: `About ${site.name} | Systems Architect & Software Engineer`,
+    title: site.pages.about.title,
   },
 };
 

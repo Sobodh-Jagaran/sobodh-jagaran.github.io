@@ -62,8 +62,16 @@ if (shell !== fallback) {
 copyFileSync(DIST_INDEX, resolve(ROOT, 'index.html'));
 copyFileSync(DIST_404, resolve(ROOT, '404.html'));
 
+for (const page of ['services.html', 'about.html']) {
+  if (!existsSync(resolve(DIST, page))) {
+    console.error(`✗ dist/${page} is missing — run \`npm run build\` first`);
+    process.exit(1);
+  }
+  copyFileSync(resolve(DIST, page), resolve(ROOT, page));
+}
+
 rmSync(OUT_ASSETS, { recursive: true, force: true });
 mkdirSync(OUT_ASSETS, { recursive: true });
 cpSync(DIST_ASSETS, OUT_ASSETS, { recursive: true });
 
-console.log('✓ published index.html, 404.html and assets/build/ to the repo root');
+console.log('✓ published index.html, services.html, about.html, 404.html and assets/build/ to the repo root');
