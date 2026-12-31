@@ -1,123 +1,114 @@
 {
+  "hourlyRate": 650,
+  "categories": [
+    {
+      "icon": "monitor-smartphone",
+      "title": "Web & apps",
+      "text": "Websites, desktop programs and mobile apps built around the way you work.",
+      "examples": "Online shops, booking sites, internal tools, staff apps"
+    },
+    {
+      "icon": "plug",
+      "title": "Integrations",
+      "text": "Your systems connected, so you stop typing the same data twice.",
+      "examples": "Payment gateways, accounting and CRM links, REST APIs"
+    },
+    {
+      "icon": "database",
+      "title": "Data & reports",
+      "text": "Messy records cleaned up into reports you can trust.",
+      "examples": "Sales reports, dashboards, imports, data clean-up"
+    },
+    {
+      "icon": "cpu",
+      "title": "Hardware & IoT",
+      "text": "Sensors and devices linked to your software, so faults show early.",
+      "examples": "Device monitoring, counters, controllers, serial and network devices"
+    },
+    {
+      "icon": "refresh-cw",
+      "title": "Legacy upgrades",
+      "text": "Old systems made stable in safe steps, without a big rewrite.",
+      "examples": "Slow or crashing programs, old code nobody wants to touch"
+    },
+    {
+      "icon": "bot",
+      "title": "Automation",
+      "text": "Routine admin, testing and updates done the same way every time.",
+      "examples": "Scheduled jobs, file processing, automated tests, safe updates"
+    }
+  ],
   "offers": [
     {
       "id": "emergency-fix",
       "title": "Emergency Fix",
-      "price": "from R750",
-      "priceValue": 750,
-      "unit": "per problem · 24 hours",
+      "price": "R650",
+      "priceValue": 650,
+      "unit": "per hour",
       "featured": true,
-      "badge": "Most booked",
       "variant": "primary",
       "bullets": [
-        "Checkout, forms, logins, broken pages",
-        "SSL, DNS, domain, email deliverability",
-        "WordPress cleanup & malware removal",
-        "No fix, no fee"
+        "Broken pages, forms, checkout or logins",
+        "SSL, domain and email problems"
       ],
-      "oneLiner": "Something broken? from R750, quoted before I start.",
+      "oneLiner": "Emergency Fix at R650 an hour, estimated before I start.",
       "cta": {
         "label": "Book an Emergency Fix",
-        "message": "Hi Sobodh, I need an Emergency Fix (from R750). Here's what's broken: "
+        "message": "Hi Sobodh, I need an Emergency Fix. Here's what's broken: "
       }
     },
     {
-      "id": "health-audit",
-      "title": "Website Health Audit",
-      "price": "from R450",
-      "priceValue": 450,
-      "unit": "written report · 48 hours",
+      "id": "one-page-site",
+      "title": "One-Page Website",
+      "price": "from R2,500",
+      "priceValue": 2500,
+      "unit": "set price · quoted first",
       "featured": false,
       "variant": "ghost",
       "bullets": [
-        "Speed, mobile and Core Web Vitals",
-        "SEO basics & Google indexing",
-        "Expired SSL, broken forms, dead links",
-        "Security, backups and plugin risk",
-        "R450 credited back if you book the fix"
+        "Copy, design and build included",
+        "Domain, hosting and SSL set up",
+        "WhatsApp button and Google listing"
       ],
-      "oneLiner": "R450 written audit of what's broken on the site and what it costs to fix.",
+      "oneLiner": "One-Page Website from R2,500, quoted before I start.",
       "cta": {
-        "label": "Audit my website",
-        "message": "Hi Sobodh, I'd like the Website Health Audit (from R450). My site is: "
-      }
-    },
-    {
-      "id": "systems-review",
-      "title": "Business Systems Review",
-      "price": "from R650",
-      "priceValue": 650,
-      "unit": "written plan · 3 working days",
-      "featured": false,
-      "variant": "ghost",
-      "bullets": [
-        "How quotes, invoices and follow-ups actually get done",
-        "Where leads die: inbox, WhatsApp, sticky notes",
-        "Booking, stock and record-keeping mapped end to end",
-        "One-page plan: what to fix first, what it saves",
-        "R650 credited against your first automation"
-      ],
-      "oneLiner": "R650 review of how your business actually runs — and what it costs you.",
-      "cta": {
-        "label": "Review my systems",
-        "message": "Hi Sobodh, I'd like the Business Systems Review (from R650). My business is: "
-      }
-    },
-    {
-      "id": "speed-seo-fix",
-      "title": "Speed & SEO Fix",
-      "price": "from R1,200",
-      "priceValue": 1200,
-      "unit": "per site · 3 working days",
-      "featured": false,
-      "variant": "ghost",
-      "bullets": [
-        "Images compressed, caching switched on, dead scripts removed",
-        "Core Web Vitals into the green on a phone",
-        "Titles, meta descriptions, headings and sitemap corrected",
-        "Measured before and after — the numbers in writing"
-      ],
-      "oneLiner": "R1,200 to make the site fast, with before-and-after numbers.",
-      "cta": {
-        "label": "Fix my speed",
-        "message": "Hi Sobodh, I'd like the Speed & SEO Fix (from R1,200). My site is: "
+        "label": "Get a quote",
+        "message": "Hi Sobodh, I need a one-page website. My business is: "
       }
     },
     {
       "id": "care-plan",
       "title": "Website Care Plan",
-      "price": "from R750",
-      "priceValue": 750,
+      "price": "from R2,500",
+      "priceValue": 2500,
       "unit": "per month · cancel anytime",
       "featured": false,
       "variant": "ghost",
       "bullets": [
-        "Monthly backups & security updates",
-        "Uptime + SSL monitoring, auto-renewal",
-        "1 hour of small changes included",
-        "Priority WhatsApp support"
+        "Backups, updates and monitoring",
+        "4 hours of small changes",
+        "Larger retainers on request"
       ],
-      "oneLiner": "R750/month to keep it from breaking again.",
+      "oneLiner": "R2,500/month to keep it from breaking again.",
       "cta": {
         "label": "Start a care plan",
-        "message": "Hi Sobodh, I'm interested in the Website Care Plan (from R750/month)."
+        "message": "Hi Sobodh, I'm interested in the Website Care Plan (from R2,500/month)."
       }
     },
     {
       "id": "automation",
       "title": "Small Automation",
-      "price": "from R950",
-      "priceValue": 950,
-      "unit": "from · 3–5 days",
+      "price": "R650",
+      "priceValue": 650,
+      "unit": "per hour",
       "featured": false,
       "variant": "ghost",
       "bullets": [
-        "Stop copying and pasting between spreadsheets",
-        "Auto-generated invoices, quotes, reports",
-        "Data scraping, imports and cleanup",
-        "WhatsApp or email alerts when something changes"
+        "No more copying between spreadsheets",
+        "Invoices and reports made for you",
+        "Alerts when something changes"
       ],
-      "oneLiner": "From R950 — automate the spreadsheet work that eats your week.",
+      "oneLiner": "Small Automation at R650 an hour, estimated before I start.",
       "cta": {
         "label": "Discuss automation",
         "message": "Hi Sobodh, I want to automate a manual task. Here's what I do by hand: "
@@ -126,78 +117,36 @@
     {
       "id": "data-reporting",
       "title": "Data & Reporting",
-      "price": "from R1,500",
-      "priceValue": 1500,
-      "unit": "from · 5 working days",
+      "price": "R650",
+      "priceValue": 650,
+      "unit": "per hour",
       "featured": false,
       "variant": "ghost",
       "bullets": [
-        "One dashboard instead of six spreadsheets",
-        "Monthly figures that build themselves — no manual capture",
-        "Duplicates, broken imports and typos cleaned up",
-        "Reads Excel, Google Sheets, SQL or your accounting export"
+        "One dashboard instead of many sheets",
+        "Duplicates and broken imports cleaned",
+        "Reads Excel, Google Sheets or SQL"
       ],
-      "oneLiner": "From R1,500 — one dashboard instead of six spreadsheets.",
+      "oneLiner": "Data & Reporting at R650 an hour, estimated before I start.",
       "cta": {
         "label": "Build my dashboard",
         "message": "Hi Sobodh, I need better reporting. Right now I track things in: "
       }
     },
     {
-      "id": "one-page-site",
-      "title": "One-Page Website",
-      "price": "from R2,500",
-      "priceValue": 2500,
-      "unit": "from · 5 working days",
-      "featured": false,
-      "variant": "ghost",
-      "bullets": [
-        "Copy, design and build included",
-        "Loads in under 2 seconds on mobile data",
-        "Domain, hosting, SSL and analytics set up",
-        "Google Business Profile & WhatsApp button"
-      ],
-      "oneLiner": "From R2,500 — a fast one-page site, live in five days.",
-      "cta": {
-        "label": "Get a quote",
-        "message": "Hi Sobodh, I need a one-page website. My business is: "
-      }
-    },
-    {
-      "id": "ai-integration",
-      "title": "AI Integration",
-      "price": "from R3,500",
-      "priceValue": 3500,
-      "unit": "from · 5–10 days",
-      "featured": false,
-      "variant": "ghost",
-      "bullets": [
-        "A support assistant trained on your own documents",
-        "Website or WhatsApp chat that answers, then hands over to you",
-        "Auto-extract data from invoices, forms and PDFs",
-        "One integration, fixed scope, with a written test it must pass"
-      ],
-      "oneLiner": "From R3,500 — put AI on one job, measured against a test you approve.",
-      "cta": {
-        "label": "Discuss AI integration",
-        "message": "Hi Sobodh, I want to use AI in my business. The task I'd automate is: "
-      }
-    },
-    {
       "id": "legacy-rescue",
       "title": "Legacy System Rescue",
-      "price": "from R4,500",
-      "priceValue": 4500,
-      "unit": "from · scoped after review",
+      "price": "R650",
+      "priceValue": 650,
+      "unit": "per hour",
       "featured": false,
       "variant": "ghost",
       "bullets": [
-        "Old PHP, .NET Framework or Access systems nobody will touch",
-        "Written down and understood before a line is changed",
-        "Stabilised first: backups, errors, security holes",
-        "Then a modernisation plan — no surprise rewrites"
+        "Old PHP, .NET or Access systems",
+        "Backups and security first",
+        "Changes in safe steps"
       ],
-      "oneLiner": "From R4,500 — the old system nobody else will work on, made safe again.",
+      "oneLiner": "Legacy System Rescue at R650 an hour, estimated before I start.",
       "cta": {
         "label": "Rescue my system",
         "message": "Hi Sobodh, I have an old system nobody wants to work on. It's built in: "

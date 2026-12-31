@@ -84,8 +84,8 @@ export function buildJsonLd(site, offers) {
     '@type': 'ProfessionalService',
     name: `${site.name} — Software & Website Services`,
     description:
-      'Fixed-price website repairs, maintenance and small business software. ' +
-      '10+ years of full-stack development in C#, .NET, Java, PHP/Laravel, Angular and React.',
+      'Website repairs, maintenance and small business software. ' +
+      '13 years of full-stack development in C#, .NET, Java, PHP/Laravel, Angular and React.',
     url: site.url,
     telephone: site.phoneTel,
     email: site.email,

@@ -40,8 +40,8 @@ const ALLOWED = new Map([
   [15000, 'rhetorical "No R15 000 agency retainer" contrast, not an offer'],
 ]);
 
-const { offers } = JSON.parse(read('content/services.json'));
-const offerPrices = new Set(offers.map((o) => o.priceValue));
+const { offers, hourlyRate } = JSON.parse(read('content/services.json'));
+const offerPrices = new Set([hourlyRate, ...offers.map((o) => o.priceValue)]);
 
 let failures = 0;
 const fail = (msg) => {
