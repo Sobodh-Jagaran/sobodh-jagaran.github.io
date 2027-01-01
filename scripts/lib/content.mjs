@@ -85,7 +85,7 @@ export function buildJsonLd(site, offers) {
     name: `${site.name} — Software & Website Services`,
     description:
       'Website repairs, maintenance and small business software. ' +
-      '13 years of full-stack development in C#, .NET, Java, PHP/Laravel, Angular and React.',
+      'Over a decade of full-stack development in C#, .NET, Java, PHP/Laravel, Angular and React.',
     url: site.url,
     telephone: site.phoneTel,
     email: site.email,

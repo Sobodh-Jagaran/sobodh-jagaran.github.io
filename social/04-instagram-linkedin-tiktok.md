@@ -10,12 +10,12 @@ Do LinkedIn properly. Keep the others short.
 
 **Headline**
 ```
-Software Engineer & Systems Architect | 13 years (C#, .NET, Java, PHP, React) | After-hours help for small business | Pietermaritzburg
+Software Engineer & Systems Architect | Over a decade (C#, .NET, Java, PHP, React) | After-hours help for small business | Pietermaritzburg
 ```
 
 **About**
 ```
-I've spent 13 years building and repairing software: enterprise systems, e-commerce, hardware integration and compliance platforms.
+I've spent over a decade building and repairing software: enterprise systems, e-commerce, hardware integration and compliance platforms.
 
 Alongside my main role, I take on small, well-scoped jobs in the evenings and weekends:
 
@@ -81,7 +81,7 @@ R650 per hour, with an estimate per ticket. Message me if something is stuck.
 ```
 Hi [Name] — I saw [specific thing].
 
-I'm a developer with 13 years of experience (C#/.NET, PHP/Laravel, Angular/React, SQL) and some evening capacity for tickets waiting in your backlog. R650 per hour, estimate first.
+I'm a developer with over a decade of experience (C#/.NET, PHP/Laravel, Angular/React, SQL) and some evening capacity for tickets waiting in your backlog. R650 per hour, estimate first.
 
 — Sobodh
 sobodh10@gmail.com · 081 7372 497
@@ -146,7 +146,7 @@ Free 30-second check: open your site on your phone.
 ```
 Software architecture and engineering for web, databases and connected hardware.
 
-R650 per hour, estimate before I start. 13 years of experience. PMB, SA and remote.
+R650 per hour, estimate before I start. Over a decade of experience. PMB, SA and remote.
 
 sobodh-jagaran.github.io
 ```

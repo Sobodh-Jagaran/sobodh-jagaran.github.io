@@ -16,14 +16,14 @@ Go to **facebook.com/pages/create** → "Business or brand".
 
 **Short description** (255 characters)
 ```
-Software architecture and engineering for web, databases and connected hardware. 13 years of experience. You get an estimate before I start. Pietermaritzburg & remote across SA.
+Software architecture and engineering for web, databases and connected hardware. Over a decade of experience. You get an estimate before I start. Pietermaritzburg & remote across SA.
 ```
 
 **Detailed description**
 ```
 I fix and build the software small businesses depend on: a checkout that won't complete, a contact form that sends nothing, admin still done by hand, an old system nobody wants to touch.
 
-13 years of building and repairing software: e-commerce, enterprise systems, hardware integration and compliance platforms.
+Over a decade of building and repairing software: e-commerce, enterprise systems, hardware integration and compliance platforms.
 
 • You get an estimate before I start.
 • You talk to the person doing the work.
@@ -57,7 +57,7 @@ I've started taking small jobs in the evenings.
 
 Checkout failing? Contact form sending nothing? SSL expired? Still copying figures between spreadsheets?
 
-13 years of building and repairing software. One developer who answers their own messages.
+Over a decade of building and repairing software. One developer who answers their own messages.
 
 R650 per hour, with an estimate before I start.
 
@@ -136,7 +136,7 @@ SET PRICES
 • One-Page Website — from R2,500
 • Website Care Plan — from R2,500 per month
 
-13 years of experience in C#, .NET, Java, PHP/Laravel, Angular, React and SQL. You deal with me directly.
+Over a decade of experience in C#, .NET, Java, PHP/Laravel, Angular, React and SQL. You deal with me directly.
 
 HOW IT WORKS
 1. Send a screenshot or the web address
@@ -169,7 +169,7 @@ Free 30-second check for anyone with a website: open it on your phone.
 🔒 = fine
 "Not secure" = visitors are being warned away
 
-I'm a software developer in PMB (13 years). Happy to look at anyone's site and tell you what's wrong, free.
+I'm a software developer in PMB with over a decade of experience. Happy to look at anyone's site and tell you what's wrong, free.
 
 If it needs work: R650 per hour, estimate first.
 ```

@@ -31,7 +31,7 @@ SET PRICES
 - Website Care Plan ...... from R2,500 per month, cancel anytime
 
 WHY ME
-13 years of building and repairing software for real businesses:
+Over a decade of building and repairing software for real businesses:
 C#, .NET, Java, PHP/Laravel, Angular, React, SQL Server, PostgreSQL.
 You deal with me directly.
 

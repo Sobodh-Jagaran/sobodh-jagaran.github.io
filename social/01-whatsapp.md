@@ -15,7 +15,7 @@ Sobodh Jagaran — Website & Software Help
 
 **Description** (max 256 characters)
 ```
-Software architecture and engineering for web, databases and connected hardware. 13 years of experience. R650 per hour, one-page websites from R2,500. You get an estimate before I start. Pietermaritzburg & remote across SA.
+Software architecture and engineering for web, databases and connected hardware. Over a decade of experience. R650 per hour, one-page websites from R2,500. You get an estimate before I start. Pietermaritzburg & remote across SA.
 ```
 
 **Address:** `Pietermaritzburg, KwaZulu-Natal` (service area only)
@@ -77,7 +77,7 @@ WhatsApp 081 7372 497
 
 ### Status 2 — experience
 ```
-13 years writing software for real businesses.
+Over a decade of writing software for real businesses.
 
 Now taking small jobs after hours:
 🔧 Fixes — R650 per hour
@@ -154,7 +154,7 @@ Only send to relevant groups, and read their rules first.
 ```
 Hi all 👋
 
-I'm a software developer (13 years) with a few evening slots for small jobs:
+I'm a software developer with over a decade of experience and a few evening slots for small jobs:
 
 • Fix something broken — R650 per hour
 • One-page website — from R2,500
@@ -204,7 +204,7 @@ Hi [Business name] 👋
 
 I looked at your site and noticed [one specific, true observation].
 
-I'm a developer in PMB with 13 years of experience and I fix this kind of thing. Would you like an estimate?
+I'm a developer in PMB with over a decade of experience and I fix this kind of thing. Would you like an estimate?
 
 — Sobodh, 081 7372 497
 ```
