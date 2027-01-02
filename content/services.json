@@ -24,6 +24,7 @@
     {
       "icon": "cpu",
       "title": "Hardware & IoT",
+      "demo": "monitor",
       "text": "Sensors and devices linked to your software, so faults show early.",
       "examples": "Device monitoring, counters, controllers, serial and network devices"
     },

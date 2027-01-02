@@ -86,6 +86,16 @@
       "message": "Hi Sobodh, I tried your profit calculator demo. I need to work out: "
     },
     {
+      "id": "monitor",
+      "tab": "Monitor",
+      "icon": "activity",
+      "title": "Device monitoring",
+      "text": "Helps you decide when to send someone out, because you hear about a fault before a customer does, without false alarms.",
+      "gains": ["Know about faults first", "No alerts for short blips", "See how each device is doing, not only if it is on"],
+      "cta": "I need monitoring",
+      "message": "Hi Sobodh, I tried your monitoring demo. I need to watch: "
+    },
+    {
       "id": "connect",
       "tab": "Game",
       "icon": "puzzle",
@@ -208,6 +218,43 @@
       ["07 Dec", "South", "Sandwiches", 14, 770],
       ["08 Dec", "North", "Juice", 16, 320],
       ["08 Dec", "South", "Coffee", 33, 924]
+    ]
+  },
+  "monitor": {
+    "waitSeconds": 5,
+    "history": 5,
+    "hours": ["9h", "10h", "11h", "12h", "13h", "14h", "15h", "16h"],
+    "devices": [
+      {
+        "name": "Front door camera",
+        "tiles": [["Recorded today", "8 h"], ["Storage used", "92%"]],
+        "chart": "Movement seen each hour",
+        "values": [12, 18, 22, 35, 41, 27, 19, 24],
+        "finding": ["Storage is 92% full", "Clear old footage or add space"]
+      },
+      {
+        "name": "Till 1",
+        "tiles": [["Sales today", "R9,840"], ["Failed card payments", "7 of 96"]],
+        "chart": "How busy: customers each hour",
+        "values": [6, 10, 12, 19, 21, 12, 8, 8],
+        "finding": ["7 of 96 card payments failed", "Check the card machine's connection"],
+        "sales": 9840
+      },
+      {
+        "name": "Till 2",
+        "tiles": [["Sales today", "R4,120"], ["Failed card payments", "0 of 41"]],
+        "chart": "How busy: customers each hour",
+        "values": [2, 3, 5, 12, 14, 6, 3, 3],
+        "finding": ["Busy only from 12h to 13h", "Open the second till at lunch only"],
+        "sales": 4120
+      },
+      {
+        "name": "Cold room sensor",
+        "tiles": [["Temperature now", "6.8 °C"], ["Safe limit", "5 °C"]],
+        "chart": "Temperature each hour (°C)",
+        "values": [3.8, 3.9, 4.1, 4.6, 5.2, 5.9, 6.4, 6.8],
+        "finding": ["Temperature has been rising since 11h", "Check the door is closing properly"]
+      }
     ]
   },
   "profit": {"cost": 28, "price": 45, "units": 400, "fixed": 5000, "step": 5}

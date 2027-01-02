@@ -1,12 +1,12 @@
-/**
- * @author Sobodh Jagaran
- */
+/**  @author Sobodh Jagaran */
+
 import site from '../../content/site.json';
 import work from '../../content/work.json';
 import { el, icon } from '../utils/dom.js';
 import { analytics } from './demos/analytics.js';
 import { connect } from './demos/connect.js';
 import { button, count, decisions, line, numberInput, printSlip, rand, redraw } from './demos/kit.js';
+import { monitor } from './demos/monitor.js';
 import { profit } from './demos/profit.js';
 import { report } from './demos/report.js';
 import { closingCta, sectionHead, waLink } from './shared.js';
@@ -526,7 +526,7 @@ const quote = () => {
   ]);
 };
 
-const panels = { booking, dashboard, invoice, stock, quote, analytics, report, profit, connect };
+const panels = { booking, dashboard, invoice, stock, quote, analytics, report, profit, monitor, connect };
 
 export const renderWork = () => {
   const sections = work.demos.map((demo) =>
